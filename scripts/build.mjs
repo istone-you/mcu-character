@@ -1,0 +1,78 @@
+// microCMS のデータを index.html に埋め込んで dist/index.html を作る。
+// 使い方: MICROCMS_API_KEY=... node scripts/build.mjs
+import fs from "node:fs";
+
+const DOMAIN = process.env.MICROCMS_SERVICE_DOMAIN || "marvel";
+const KEY = process.env.MICROCMS_API_KEY;
+if (!KEY) throw new Error("MICROCMS_API_KEY is not set");
+
+const getAll = async endpoint => {
+  const items = [];
+  for (let offset = 0; ; offset += 100) {
+    const res = await fetch(`https://${DOMAIN}.microcms.io/api/v1/${endpoint}?limit=100&offset=${offset}`, {
+      headers: { "X-MICROCMS-API-KEY": KEY },
+    });
+    if (!res.ok) throw new Error(`${endpoint}: ${res.status} ${await res.text()}`);
+    const page = await res.json();
+    items.push(...page.contents);
+    if (items.length >= page.totalCount) return items;
+  }
+};
+
+const one = v => (Array.isArray(v) ? v[0] : v);
+const day = iso => iso.slice(0, 10);
+const byDate = (a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title);
+
+const works = (await getAll("works")).map(w => ({
+  id: w.id,
+  title: w.title,
+  kind: one(w.kind),
+  series: one(w.series),
+  date: day(w.date),
+  img: w.poster ? `${w.poster.url}?w=360&h=540&fit=crop` : "",
+  story: w.story || "",
+  watched: w.watched !== false,
+  inList: w.inList !== false,
+}));
+const workById = Object.fromEntries(works.map(w => [w.id, w]));
+const titles = list => (list || []).map(r => workById[r.id]).filter(Boolean).sort(byDate).map(w => w.title);
+
+const characters = (await getAll("characters"))
+  .map(c => {
+    const debut = workById[c.debut.id];
+    const entry = {
+      id: c.id,
+      jp: c.name,
+      en: c.nameEn || "",
+      actor: c.actor || "",
+      debut: debut.title,
+      group: c.group || "",
+      note: c.note || "",
+      img: c.image ? `${c.image.url}?h=640` : "",
+      date: debut.date,
+      films: titles(c.films),
+      series: titles(c.series),
+      sortOrder: c.sortOrder ?? 9999,
+    };
+    const villain = titles(c.villainIn);
+    if (villain.length) entry.villain = villain;
+    return entry;
+  })
+  .sort((a, b) => a.date.localeCompare(b.date) || a.sortOrder - b.sortOrder);
+characters.forEach(c => delete c.sortOrder);
+
+// 映画・ドラマ一覧に出すのは inList の作品だけ
+const listed = works.filter(w => w.inList).sort(byDate).map(({ id, inList, ...w }) => w);
+
+let html = fs.readFileSync("index.html", "utf8");
+const swap = (re, value) => {
+  if (!re.test(html)) throw new Error(`placeholder not found: ${re}`);
+  html = html.replace(re, () => value);
+};
+swap(/^const DATA = .*;$/m, `const DATA = ${JSON.stringify(characters)};`);
+swap(/^const FILMS = .*;$/m, `const FILMS = ${JSON.stringify(listed)};`);
+html = html.replace(/映画・ドラマ\d+作品/g, `映画・ドラマ${listed.length}作品`);
+
+fs.mkdirSync("dist", { recursive: true });
+fs.writeFileSync("dist/index.html", html);
+console.log(`built: ${characters.length} characters, ${listed.length} listed works (${works.length} total)`);

@@ -289,6 +289,7 @@ const openChar = i => {
     }));
   });
   modal.classList.add("on");
+  modal.querySelectorAll(".sheet, .bd").forEach(e => e.scrollTop = 0);  // m-scrolltop
 };
 // 一覧の画像と詳細の画像をつなぐアニメーション（非対応ブラウザではそのまま切り替え）
 // 名前は画像を包む枠に付ける。img に付け外しすると iPhone（WebKit）で画像が描き直されないため。
@@ -334,6 +335,7 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
     }));
     document.getElementById("w-chars-row").hidden = !chips.children.length;
     wmodal.classList.add("on");
+    wmodal.querySelectorAll(".sheet, .bd").forEach(e => e.scrollTop = 0);
   };
   window.openWork = title => {
     const f = FILMS.find(x => x.title === title);
