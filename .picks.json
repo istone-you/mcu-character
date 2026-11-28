@@ -557,9 +557,9 @@
   "path": "images/debut/spiderman.jpg"
  },
  "zemo": {
-  "file": "ZemoDemandsMissionReport.jpg",
-  "sub": "manual",
-  "path": "images/debut/zemo.jpg"
+  "file": "Helmut_Zemo_(2016).jpg",
+  "sub": "Gallery (cropped)",
+  "path": "images/zemo.jpg"
  },
  "wong": {
   "file": "Wong Spanish Poster.jpg",
@@ -672,9 +672,9 @@
   ]
  },
  "vulture": {
-  "file": "Adrian Toomes (GCT Salvage).png",
-  "sub": "manual",
-  "path": "images/debut/vulture.png"
+  "file": "Adrian_Toomes_(Staten_Island_Ferry).png",
+  "sub": "Gallery (cropped)",
+  "path": "images/vulture.jpg"
  },
  "hela": {
   "file": "Hela - Return to Asgard.png",
@@ -1155,6 +1155,357 @@
    "US Agent Funko Pop.jpg",
    "51627-falcon-winter-soldier-john-f-walker-funko-pop-vinyl-popcultcha.png",
    "The Falcon and The Winter Soldier Assembled Cover Card.jpeg"
+  ]
+ },
+ "xm-wolverine": {
+  "file": "Wolverine 16.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/wolverine.jpg",
+  "alts": [
+   "Wolverine 10.jpg",
+   "X1 Wolverine poster.jpg",
+   "Wolverine 16.jpg",
+   "X-menmoviewolveine.jpg"
+  ]
+ },
+ "xm-professorx": {
+  "file": "Professorxavier1.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/professorx.jpg",
+  "alts": [
+   "Professor X 06.jpg",
+   "X-men-2000-09-g.jpg",
+   "X1 Poster.jpg",
+   "Professorxavier1.jpg"
+  ]
+ },
+ "xm-magneto": {
+  "file": "Magneto 12.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/magneto.jpg",
+  "alts": [
+   "Magneto 08.jpg",
+   "6a00d8341c630a53ef01310fb2586a970c-600wi.jpg",
+   "8803.jpg",
+   "0080.jpg",
+   "Magneto.jpg",
+   "Magneto1.jpg",
+   "Magneto 12.jpg",
+   "Magneto X2 1.jpg",
+   "X2 Magneto poster.jpg",
+   "X2 magneto still.jpg"
+  ]
+ },
+ "xm-cyclops": {
+  "file": "Cyclops X1.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/cyclops.jpg",
+  "alts": [
+   "Cyclops 09.jpg",
+   "Cyclops 13.jpg",
+   "Cyclops X1.jpg",
+   "Cyclops X.jpg"
+  ]
+ },
+ "xm-jean": {
+  "file": "X101 001.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/jean.jpg",
+  "alts": [
+   "X101 001.jpg",
+   "x-men(2000) 0299.jpg",
+   "XM1 Jean at a Senate Hearing.png",
+   "Jean as doctor.jpg"
+  ]
+ },
+ "xm-storm": {
+  "file": "Xmen65.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/storm.jpg",
+  "alts": [
+   "Storm 07.jpg",
+   "X1 Strom poster.jpg",
+   "Xmen65.jpg",
+   "Xmen64.jpg"
+  ]
+ },
+ "xm-rogue": {
+  "file": "X1 Rogue.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/rogue.jpg",
+  "alts": [
+   "X1 Rogue.jpg",
+   "Rogue-x-men-the-movie-18977618-550-825.jpg",
+   "Marie.jpg",
+   "AnnaPaquinRogue.jpg"
+  ]
+ },
+ "xm-mystique": {
+  "file": "Mystique 04.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/mystique.jpg",
+  "alts": [
+   "Mystique05-XM.png",
+   "X-men-movie-screencaps.com-9135.jpg",
+   "Mystique 04.jpg",
+   "Raven promo.jpg"
+  ]
+ },
+ "xm-sabretooth": {
+  "file": "Sabretooth 01.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/sabretooth.jpg",
+  "alts": [
+   "Sabretooth 01.jpg",
+   "Sabretooth 02.jpg",
+   "X-men-2000-10-g.jpg",
+   "X1 Creed.jpg"
+  ]
+ },
+ "xm-toad": {
+  "file": "Toad1.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/toad.jpg",
+  "alts": [
+   "Toad01-XM.png",
+   "Toad07-XM.png",
+   "Toad1.jpg",
+   "Toad Crop.png"
+  ]
+ },
+ "xm-iceman": {
+  "file": "740full-iceman-(shawn-ashmore).jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/iceman.jpg",
+  "alts": [
+   "X1 Iceman.jpg",
+   "740full-iceman-(shawn-ashmore).jpg",
+   "2003 x men 2 026.jpg"
+  ]
+ },
+ "xm-nightcrawler": {
+  "file": "Nightcrawler 01.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/nightcrawler.jpg",
+  "alts": [
+   "Nightcrawler 02.jpg",
+   "Nightcrawler 01.jpg",
+   "Nightcrawler 06.jpg",
+   "Nightcrawler.png"
+  ]
+ },
+ "xm-stryker": {
+  "file": "William Stryker (X2 - Promotional).jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/stryker.jpg",
+  "alts": [
+   "William Stryker (X2 - Promotional).jpg",
+   "X-men-2-2003-50-g.jpg",
+   "X20101bd8.jpg"
+  ]
+ },
+ "xm-pyro": {
+  "file": "X2pyro10.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/pyro.jpg",
+  "alts": [
+   "X2pyro10.jpg",
+   "X2 pyro meets magneto.jpg",
+   "1779-x2-x-men-united-teamwork.jpg"
+  ]
+ },
+ "xm-deathstrike": {
+  "file": "Deathstrikex2.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/deathstrike.jpg",
+  "alts": [
+   "Deathstrikex2.jpg",
+   "Yuriko Oyama (Earth-10005) 0005.jpg"
+  ]
+ },
+ "xm-colossus": {
+  "file": "db cud011.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/colossus.jpg",
+  "alts": [
+   "db cud191.jpg",
+   "db cud011.jpg",
+   "db cud181.jpg",
+   "db cud031.jpg"
+  ]
+ },
+ "xm-beast": {
+  "file": "beast promo pose.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/beast.jpg",
+  "alts": [
+   "Beast.png",
+   "beast promo pose.jpg",
+   "HankMcCoy X3 promo.jpg",
+   "Beast 02.jpg"
+  ]
+ },
+ "xm-juggernaut": {
+  "file": "JuggyXMN3.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/juggernaut.jpg",
+  "alts": [
+   "JuggyXMN3.jpg",
+   "Juggernaut01.jpg",
+   "X-men-l-affrontement-final-photo-vinnie-jones-977484.jpg"
+  ]
+ },
+ "xm-angel": {
+  "file": "Angel head.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/angel.jpg",
+  "alts": [
+   "Angel head.jpg",
+   "Angel 07.jpg",
+   "AngelPromo3-X3.jpg",
+   "Angel 02.jpg"
+  ]
+ },
+ "xm-kitty": {
+  "file": "X-Men-The-Last-Stand-Shadowcat.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/kitty.jpg",
+  "alts": [
+   "X-Men-The-Last-Stand-Shadowcat.jpg",
+   "Shadowcat 01.jpg",
+   "KittyPryde.jpg",
+   "Shadowcat 04.jpg"
+  ]
+ },
+ "xm-deadpool": {
+  "file": "Deadpool - Arms Crossed (Transparent).png",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/deadpool.jpg",
+  "alts": [
+   "Deadpool toilet.jpg",
+   "DPPromotional.jpg",
+   "Deadpool Entertainment Weekly.jpg",
+   "Deadpool Comic Con promo.jpg",
+   "DP2 - Wade Wilson (Raining).jpg",
+   "Deadpool (Thumbs Up - Transparent).png",
+   "Deadpool - Arms Crossed (Transparent).png",
+   "Deadpool Textless.jpg",
+   "Deadpool Textless Poster 01.jpg",
+   "Deadpool pose.jpg"
+  ]
+ },
+ "xm-vanessa": {
+  "file": "Vanessa DP2.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/vanessa.jpg",
+  "alts": [
+   "Wade and Vanessa.png",
+   "Vanessa DP2.jpg"
+  ]
+ },
+ "xm-weasel": {
+  "file": "Weasel TJ Miller.png",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/weasel.jpg",
+  "alts": [
+   "Weasel TJ Miller.png"
+  ]
+ },
+ "xm-ajax": {
+  "file": "AjaxM.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/ajax.jpg",
+  "alts": [
+   "AjaxM.jpg",
+   "DeadpoolAjaxLiftsWarlord.jpg"
+  ]
+ },
+ "xm-negasonic": {
+  "file": "Negasonic Teenage Warhead (Promotional of DP2).jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/negasonic.jpg",
+  "alts": [
+   "Deadpool (film) 40.png",
+   "3157582-negasonic-teenage-deadpool.jpg",
+   "Negasonic Teenage Warhead (Promotional of DP2).jpg"
+  ]
+ },
+ "xm-laura": {
+  "file": "X-23 Laura.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/laura.jpg",
+  "alts": [
+   "X-23 Laura.jpg",
+   "LoganFillStill46.jpg",
+   "MARVEL-STUDIOS X-MEN LAURA X-23 JAMES-MANGOLD DAFNE-KEEN .jpg"
+  ]
+ },
+ "xm-caliban": {
+  "file": "CalibanLogan.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/caliban.jpg",
+  "alts": [
+   "Caliban.png",
+   "CalibanLogan.jpg",
+   "Logan(Film)Still13.jpg"
+  ]
+ },
+ "xm-pierce": {
+  "file": "21226947 1689134961119164 4615641082011582464 n.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/pierce.jpg",
+  "alts": [
+   "Boyd-Holbrook-Logan-Donald-Pierce-Leather-Coat-2.png",
+   "Logan-Final-Trailer-Donald-Pierce-with-gun.jpg",
+   "21226947 1689134961119164 4615641082011582464 n.jpg"
+  ]
+ },
+ "xm-cable": {
+  "file": "Cable.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/cable.jpg",
+  "alts": [
+   "Cable.jpg",
+   "Cable_01.jpg",
+   "DP2_Cable.jpg",
+   "Deadpool 2 The Second Coming poster.jpg"
+  ]
+ },
+ "xm-domino": {
+  "file": "Domino.jpg",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/domino.jpg",
+  "alts": [
+   "Domino.jpg",
+   "Domino on Deadpool.jpg",
+   "IMG_4702.JPG",
+   "81243D02-350D-4FDC-BE10-7232A9EE9724.jpeg"
+  ]
+ },
+ "xm-firefist": {
+  "file": "RussellCollins-Deadpool2.png",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/firefist.jpg",
+  "alts": [
+   "DP2 Promo 1.jpg",
+   "russel01.jpg",
+   "dc4dc72ffbd3d3852f25040f6ffcffab0d87b6ec.jpg",
+   "DEADPOOL-2-1352772.png",
+   "Maxresdefault (1).jpg",
+   "Russell.jpg",
+   "RussellCollins-Deadpool2.png",
+   "Sala-Baker-Deadpool2-Firefist5.jpg"
+  ]
+ },
+ "xm-yukio": {
+  "file": "Yukio DP2.png",
+  "sub": "X-Men Movies Wiki",
+  "path": "images/xmen/yukio.jpg",
+  "alts": [
+   "Yukio DP2.png",
+   "Yukio_in_Deadpool_2.png",
+   "IMG_20180518_114538.jpg",
+   "DP2 - Purple Haired Mutant.jpg"
   ]
  }
 }
