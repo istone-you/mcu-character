@@ -148,7 +148,8 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 .qz-pic{position:relative}
 .show-villain .qz-pic.villain{border:2px solid var(--red)}
 #pane-chars .ftoggles{margin-top:12px}
-#pane-chars.quizmode .ctog[data-opt=bywork]{display:none}
+#pane-chars.quizmode .ctog[data-opt=bywork],#pane-chars.quizmode .ctog[data-opt=dup]{display:none}
+#pane-chars.flat .ctog[data-opt=dup]{opacity:.4;pointer-events:none}
 #pane-chars.flat .fgroup{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
 #pane-chars.flat .fgroup h2{grid-column:1/-1;margin-bottom:0}
 #pane-chars.flat .sec,#pane-chars.flat .grid{display:contents}
@@ -197,6 +198,7 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
   </div></div>
   <div class="ftoggles">
     <button class="ftog ctog" data-opt="bywork" data-default="1">作品ごとに表示</button>
+    <button class="ftog ctog" data-opt="dup" data-default="0">重複表示</button>
     <button class="ftog ctog" data-opt="villain" data-default="0">ヴィラン表示</button>
   </div>
   <div id="char-list"></div>
@@ -413,90 +415,119 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
 // 未視聴作品が初登場のキャラは、それ以降に出ている視聴済み作品のうち一番早いものの枠に表示する。
 // 該当作品がなければ一覧・クイズに出さない。
 const VISIBLE = [];
-const VILLAIN = new Set();  // 表示中の枠で敵役のキャラ
+const VILLAIN = new Set();  // 通常表示の枠で敵役のキャラ（クイズ用）
 (() => {
   const unwatched = new Set(FILMS.filter(f => f.watched === false).map(f => f.title));
-  const date = Object.fromEntries(FILMS.map(f => [f.title, f.date]));
-  const sections = new Map();
+  const work = Object.fromEntries(FILMS.map(f => [f.title, f]));
+  const seriesOf = (t, d) => (work[t] || {}).series || (d.group === "xmen" ? "fox" : d.group === "sony" ? "sony" : "mcu");
+  // 通常表示：キャラごとに1つの枠
+  const home = {};  // i -> その枠の作品
   DATA.forEach((d, i) => {
-    const seriesOf = t => (FILMS.find(f => f.title === t) || {}).series || (d.group === "xmen" ? "fox" : d.group === "sony" ? "sony" : "mcu");
-    let label = d.debut, day = d.date, moved = 0;
+    let label = d.debut, moved = 0;
     if (unwatched.has(d.debut)) {
       const next = [...d.films, ...d.series]
-        .filter(t => date[t] && !unwatched.has(t) && date[t] >= d.date)
-        .sort((a, b) => date[a].localeCompare(date[b]))[0];
+        .filter(t => work[t] && !unwatched.has(t) && work[t].date >= d.date)
+        .sort((a, b) => work[a].date.localeCompare(work[b].date))[0];
       if (!next) return;
-      label = next; day = date[next]; moved = 1;
+      label = next; moved = 1;
     }
     VISIBLE.push(i);
-    const series = seriesOf(label);
-    const key = series + "|" + label;
-    if (!sections.has(key)) sections.set(key, { day, label, series, items: [] });
-    sections.get(key).items.push({ i, moved });
+    home[i] = { label, moved };
+    if ((d.villain || []).includes(label)) VILLAIN.add(i);
   });
-  const el = (tag, cls, text) => Object.assign(document.createElement(tag), cls ? { className: cls } : {}, text != null ? { textContent: text } : {});
-  const root = document.getElementById("char-list");
-  const groups = { mcu: el("section", "fgroup"), fox: el("section", "fgroup"), sony: el("section", "fgroup") };
-  groups.mcu.append(el("h2", null, "マーベル・シネマティック・ユニバース"));
-  groups.fox.append(el("h2", null, "X-MEN（20世紀フォックス）"));
-  groups.sony.append(el("h2", null, "スパイダーマン／ヴェノム（Sony）"));
-  root.append(groups.mcu, groups.fox, groups.sony);
-  [...sections.entries()].sort((a, b) => a[1].day.localeCompare(b[1].day)).forEach(([label, s]) => {
-    const list = groups[s.series];
-    const sec = el("section", "sec");
-    const head = el("div", "sec-head");
-    const ttl = el("span", "ttl", s.label.replace(/\s*\(\d{4}\)$/, ""));
-    if (FILMS.some(f => f.title === s.label)) {
-      ttl.classList.add("wlink");
-      ttl.onclick = () => window.openWork(s.label);
-    }
-    head.append(el("span", "yr", s.day.slice(0, 4)), ttl, el("span", "ln"));
-    const grid = el("div", "grid");
-    // 他の作品から移ってきたキャラは後ろに。その中では味方を敵より先に並べる
-    const isV = i => (DATA[i].villain || []).includes(s.label) ? 1 : 0;
-    s.items.sort((a, b) => a.moved - b.moved || (a.moved && isV(a.i) - isV(b.i)) || a.i - b.i).forEach(({ i }) => {
-      const d = DATA[i];
-      const [jp, alias] = d.jp.split(" / ");
-      // その枠の作品で敵役だったキャラは赤いカードにする
-      const villain = (d.villain || []).includes(s.label);
-      if (villain) VILLAIN.add(i);
-      const card = el("article", villain ? "card villain" : "card");
-      const thumb = el("div", "thumb");
-      const img = el("img");
-      img.src = d.img; img.alt = jp; img.loading = "lazy";
-      const nm = el("div", "nm");
-      nm.append(el("div", "jp", jp), el("div", "en", alias || d.en));
-      const ph = el("div", "ph");
-      ph.append(img);
-      thumb.append(ph, nm);
-      if (villain) thumb.append(el("span", "vtag", "VILLAIN"));
-      card.append(thumb, el("div", "ac", d.actor));
-      card.onclick = () => {
-        charFrom = ph;
-        morph(ph, document.querySelector("#modal .pic"), () => openChar(i));
-      };
-      grid.append(card);
+  const normalSections = () => {
+    const m = new Map();
+    VISIBLE.forEach(i => {
+      const { label, moved } = home[i];
+      const day = work[label] ? work[label].date : DATA[i].date;
+      if (!m.has(label)) m.set(label, { day, label, series: seriesOf(label, DATA[i]), items: [] });
+      m.get(label).items.push({ i, moved });
     });
-    sec.append(head, grid);
-    list.append(sec);
-  });
-  Object.values(groups).forEach(g => g.hidden = !g.querySelector(".card"));  // 表示するキャラがいない区切りは隠す
+    return [...m.values()];
+  };
+  // 重複表示：視聴済みの作品ごとに、出演したキャラ全員
+  // 並びはその作品のヴィランを最後に、それ以外はキャスト（クレジット順）。キャストにないキャラはその後ろ
+  const dupSections = () => FILMS.filter(f => f.watched !== false).map(f => ({
+    day: f.date, label: f.title, series: f.series, dup: true,
+    items: VISIBLE.filter(i => home[i].label === f.title || DATA[i].films.includes(f.title) || DATA[i].series.includes(f.title))
+      .map(i => { const r = (f.cast || []).indexOf(DATA[i].id); return { i, rank: r < 0 ? 9999 : r }; }),
+  })).filter(s => s.items.length);
+
+  const el = (tag, cls, text) => Object.assign(document.createElement(tag), cls ? { className: cls } : {}, text != null ? { textContent: text } : {});
+  const card = (i, label) => {
+    const d = DATA[i];
+    const [jp, alias] = d.jp.split(" / ");
+    // その枠の作品で敵役だったキャラは赤いカードにする
+    const villain = (d.villain || []).includes(label);
+    const c = el("article", villain ? "card villain" : "card");
+    const thumb = el("div", "thumb");
+    const img = el("img");
+    img.src = d.img; img.alt = jp; img.loading = "lazy";
+    const nm = el("div", "nm");
+    nm.append(el("div", "jp", jp), el("div", "en", alias || d.en));
+    const ph = el("div", "ph");
+    ph.append(img);
+    thumb.append(ph, nm);
+    if (villain) thumb.append(el("span", "vtag", "VILLAIN"));
+    c.append(thumb, el("div", "ac", d.actor));
+    c.onclick = () => {
+      charFrom = ph;
+      morph(ph, document.querySelector("#modal .pic"), () => openChar(i));
+    };
+    return c;
+  };
+  const root = document.getElementById("char-list");
+  const render = dup => {
+    root.replaceChildren();
+    const groups = { mcu: el("section", "fgroup"), fox: el("section", "fgroup"), sony: el("section", "fgroup") };
+    groups.mcu.append(el("h2", null, "マーベル・シネマティック・ユニバース"));
+    groups.fox.append(el("h2", null, "X-MEN（20世紀フォックス）"));
+    groups.sony.append(el("h2", null, "スパイダーマン／ヴェノム（Sony）"));
+    root.append(groups.mcu, groups.fox, groups.sony);
+    (dup ? dupSections() : normalSections()).sort((a, b) => a.day.localeCompare(b.day)).forEach(s => {
+      const sec = el("section", "sec");
+      const head = el("div", "sec-head");
+      const ttl = el("span", "ttl", s.label.replace(/\s*\(\d{4}\)$/, ""));
+      if (work[s.label]) {
+        ttl.classList.add("wlink");
+        ttl.onclick = () => window.openWork(s.label);
+      }
+      head.append(el("span", "yr", s.day.slice(0, 4)), ttl, el("span", "ln"));
+      const grid = el("div", "grid");
+      // 通常：その作品が初登場のキャラ → 他の作品から移ってきたキャラ（味方が先）／重複表示：キャスト順
+      const isV = i => (DATA[i].villain || []).includes(s.label) ? 1 : 0;
+      s.items.sort(s.dup ? (a, b) => isV(a.i) - isV(b.i) || a.rank - b.rank || a.i - b.i
+                         : (a, b) => a.moved - b.moved || (a.moved === 1 && isV(a.i) - isV(b.i)) || a.i - b.i)
+        .forEach(({ i }) => grid.append(card(i, s.label)));
+      sec.append(head, grid);
+      groups[s.series].append(sec);
+    });
+    Object.values(groups).forEach(g => g.hidden = !g.querySelector(".card"));  // 表示するキャラがいない区切りは隠す
+  };
+
   const pane = document.getElementById("pane-chars");
+  const state = {};
+  const apply = () => {
+    pane.classList.toggle("flat", !state.bywork);
+    pane.classList.toggle("show-villain", state.villain);
+    pane.classList.toggle("dupmode", state.dup);
+    render(state.dup && state.bywork);  // 「作品ごとに表示」がオフのときは重複表示しない
+  };
   document.querySelectorAll(".ctog").forEach(b => {
     const k = "chars-v1-" + b.dataset.opt;
-    const set = on => {
-      b.classList.toggle("on", on);
-      pane.classList.toggle(b.dataset.opt === "bywork" ? "flat" : "show-villain", b.dataset.opt === "bywork" ? !on : on);
-    };
     let on = b.dataset.default === "1";
     try { const v = localStorage.getItem(k); if (v !== null) on = v === "1"; } catch (e) {}
-    set(on);
+    state[b.dataset.opt] = on;
+    b.classList.toggle("on", on);
     b.onclick = () => {
       const now = !b.classList.contains("on");
-      set(now);
+      b.classList.toggle("on", now);
+      state[b.dataset.opt] = now;
       try { localStorage.setItem(k, now ? "1" : "0"); } catch (e) {}
+      apply();
     };
   });
+  apply();
 })();
 // /WATCH
 // TABS

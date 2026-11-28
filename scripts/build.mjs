@@ -36,9 +36,13 @@ const works = (await getAll("works")).map(w => ({
   story: w.story || "",
   watched: w.watched !== false,
   inList: w.inList !== false,
+  cast: (w.cast || []).map(c => c.id),          // クレジット順
+  villains: (w.villains || []).map(c => c.id),
 }));
 const workById = Object.fromEntries(works.map(w => [w.id, w]));
-const titles = list => (list || []).map(r => workById[r.id]).filter(Boolean).sort(byDate).map(w => w.title);
+// キャラの登場作品・ヴィランの作品は、作品側のキャスト・ヴィランから逆算する
+const appearances = id => works.filter(w => w.cast.includes(id)).sort(byDate);
+const titlesOf = (list, kind) => list.filter(w => (kind === "film") === (w.kind === "film")).map(w => w.title);
 
 const characters = (await getAll("characters"))
   .map(c => {
@@ -53,11 +57,11 @@ const characters = (await getAll("characters"))
       note: c.note || "",
       img: c.image ? `${c.image.url}?h=640` : "",
       date: debut.date,
-      films: titles(c.films),
-      series: titles(c.series),
+      films: titlesOf(appearances(c.id), "film"),
+      series: titlesOf(appearances(c.id), "series"),
       sortOrder: c.sortOrder ?? 9999,
     };
-    const villain = titles(c.villainIn);
+    const villain = works.filter(w => w.villains.includes(c.id)).sort(byDate).map(w => w.title);
     if (villain.length) entry.villain = villain;
     return entry;
   })
@@ -65,7 +69,7 @@ const characters = (await getAll("characters"))
 characters.forEach(c => delete c.sortOrder);
 
 // 映画・ドラマ一覧に出すのは inList の作品だけ
-const listed = works.filter(w => w.inList).sort(byDate).map(({ id, inList, ...w }) => w);
+const listed = works.filter(w => w.inList).sort(byDate).map(({ id, inList, villains, ...w }) => w);
 
 let html = fs.readFileSync("index.html", "utf8");
 const swap = (re, value) => {
