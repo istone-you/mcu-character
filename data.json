@@ -2509,6 +2509,22 @@
   "series": []
  },
  {
+  "id": "america",
+  "jp": "アメリカ・チャベス",
+  "en": "America Chavez",
+  "actor": "ソチトル・ゴメス",
+  "debut": "ドクター・ストレンジ/マルチバース・オブ・マッドネス (2022)",
+  "group": "newgen",
+  "note": "マルチバースを渡る力を持つ少女。その力をワンダに狙われる。",
+  "img": "images/america.jpg",
+  "order": 34,
+  "date": "2022-05-06",
+  "films": [
+   "ドクター・ストレンジ/マルチバース・オブ・マッドネス (2022)"
+  ],
+  "series": []
+ },
+ {
   "id": "kamala",
   "jp": "カマラ・カーン / ミズ・マーベル",
   "en": "Kamala Khan / Ms. Marvel",
@@ -2517,7 +2533,7 @@
   "group": "newgen",
   "note": "キャプテン・マーベルの大ファンの高校生。光の力を操る。",
   "img": "images/kamala.jpg",
-  "order": 34,
+  "order": 35,
   "date": "2022-06-08",
   "films": [
    "マーベルズ (2023)"
@@ -2535,7 +2551,7 @@
   "group": "villain",
   "note": "ネクロソードを手に、全ての神の抹殺を誓った男。",
   "img": "images/gorr.png",
-  "order": 35,
+  "order": 36,
   "date": "2022-07-08",
   "films": [
    "ソー: ラブ&サンダー (2022)"
@@ -2551,7 +2567,7 @@
   "group": "wakanda",
   "note": "海底王国タロカンを統べる有翼の王。",
   "img": "images/namor.png",
-  "order": 36,
+  "order": 37,
   "date": "2022-11-11",
   "films": [
    "ブラックパンサー/ワカンダ・フォーエバー (2022)"
@@ -2567,7 +2583,7 @@
   "group": "villain",
   "note": "無数の時間線を征服してきた、多元宇宙規模の脅威。",
   "img": "images/kang.jpg",
-  "order": 37,
+  "order": 38,
   "date": "2023-02-17",
   "films": [
    "アントマン&ワスプ: クアントマニア (2023)"
@@ -2585,7 +2601,7 @@
   "group": "guardians",
   "note": "ソヴリンが生み出した「完璧な」人造生命体。世間知らずで力任せ。",
   "img": "images/warlock.jpg",
-  "order": 38,
+  "order": 39,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -2601,7 +2617,7 @@
   "group": "villain",
   "note": "完璧な社会を作るため生物の改造を繰り返す科学者。ロケットの創造主。",
   "img": "images/highevo.jpg",
-  "order": 38,
+  "order": 39,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -2617,7 +2633,7 @@
   "group": "guardians",
   "note": "ロケットと同じ実験施設にいたカワウソ。彼の最初の友達。",
   "img": "images/lylla.jpg",
-  "order": 38,
+  "order": 39,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -2633,7 +2649,7 @@
   "group": "villain",
   "note": "滅びかけたクリー帝国の指導者。故郷を救うため他の惑星から資源を奪う。",
   "img": "images/darbenn.jpg",
-  "order": 39,
+  "order": 40,
   "date": "2023-11-10",
   "films": [
    "マーベルズ (2023)"
@@ -2649,7 +2665,7 @@
   "group": "newgen",
   "note": "不死身の口達者。第四の壁を平気でぶち抜く。",
   "img": "images/deadpool.png",
-  "order": 40,
+  "order": 41,
   "date": "2024-07-26",
   "films": [
    "デッドプール&ウルヴァリン (2024)"
@@ -2665,7 +2681,7 @@
   "group": "newgen",
   "note": "アダマンチウムの爪と高速治癒能力を持つミュータント。",
   "img": "images/wolverine.png",
-  "order": 40,
+  "order": 41,
   "date": "2024-07-26",
   "films": [
    "デッドプール&ウルヴァリン (2024)"
@@ -2681,7 +2697,7 @@
   "group": "support",
   "note": "元ウィドウの大統領補佐官。ロス大統領の側近。",
   "img": "images/ruth.jpg",
-  "order": 41,
+  "order": 42,
   "date": "2025-02-14",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -2697,7 +2713,7 @@
   "group": "villain",
   "note": "サーペント・ソサエティを率いる傭兵。",
   "img": "images/sidewinder.jpg",
-  "order": 41,
+  "order": 42,
   "date": "2025-02-14",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -2713,7 +2729,7 @@
   "group": "thunderbolts",
   "note": "超人実験の唯一の成功例。光と闇（ヴォイド）を内に抱える青年。",
   "img": "images/bob.jpg",
-  "order": 42,
+  "order": 43,
   "date": "2025-05-02",
   "films": [
    "サンダーボルツ* (2025)"
@@ -2729,7 +2745,7 @@
   "group": "support",
   "note": "ヴァレンティーナの有能なアシスタント。",
   "img": "images/mel.jpg",
-  "order": 42,
+  "order": 43,
   "date": "2025-05-02",
   "films": [
    "サンダーボルツ* (2025)"
@@ -2745,7 +2761,7 @@
   "group": "fantastic4",
   "note": "全身を自在に伸ばす天才科学者。ファンタスティック4のリーダー。",
   "img": "images/reed.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2761,7 +2777,7 @@
   "group": "fantastic4",
   "note": "透明化とフォースフィールドを操る、チームの要。リードの妻。",
   "img": "images/sue.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2777,7 +2793,7 @@
   "group": "fantastic4",
   "note": "全身を炎に変えて空を飛ぶ、スーの弟。",
   "img": "images/johnny.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2793,7 +2809,7 @@
   "group": "fantastic4",
   "note": "岩の体を持つ怪力の男。心優しいチームの兄貴分。",
   "img": "images/ben.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2809,7 +2825,7 @@
   "group": "cosmic",
   "note": "ギャラクタスに仕え、食らう星を探す銀色の伝令。",
   "img": "images/surfer.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2825,7 +2841,7 @@
   "group": "villain",
   "note": "惑星を喰らう宇宙的存在。地球に狙いを定める。",
   "img": "images/galactus.jpg",
-  "order": 43,
+  "order": 44,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
