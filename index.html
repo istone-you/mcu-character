@@ -163,6 +163,10 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 .wlink:hover{color:#fff;text-decoration-color:var(--red)}
 .sec-head .wlink{text-decoration:none}
 .sec-head .wlink:hover{text-decoration:underline;text-decoration-color:var(--red)}
+::view-transition-group(hero){animation-duration:.38s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-image-pair(hero){overflow:hidden;border-radius:12px}
+::view-transition-old(hero),::view-transition-new(hero){width:100%;height:100%;object-fit:cover}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
 .vtag{position:absolute;top:9px;left:9px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.14em;color:#fff;
  background:var(--red);border-radius:5px;padding:3px 7px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 /* /CMODE */
@@ -284,7 +288,23 @@ const openChar = i => {
   });
   modal.classList.add("on");
 };
-const shut = () => modal.classList.remove("on");
+// 一覧の画像と詳細の画像をつなぐアニメーション（非対応ブラウザではそのまま切り替え）
+const morph = (from, to, update) => {
+  if (!document.startViewTransition || !from || !to || !from.isConnected || !from.getClientRects().length) { update(); return; }
+  from.style.viewTransitionName = "hero";
+  const t = document.startViewTransition(() => {
+    from.style.viewTransitionName = "";
+    update();
+    to.style.viewTransitionName = "hero";
+  });
+  t.finished.finally(() => { to.style.viewTransitionName = ""; });
+};
+let charFrom = null;
+const shut = () => {
+  if (!modal.classList.contains("on")) return;
+  morph(document.getElementById("m-img"), charFrom, () => modal.classList.remove("on"));
+  charFrom = null;
+};
 document.getElementById("close").onclick = shut;
 modal.onclick = e => { if (e.target === modal) shut(); };
 document.addEventListener("keydown", e => { if (e.key === "Escape") shut(); });
@@ -315,10 +335,16 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
     const f = FILMS.find(x => x.title === title);
     if (!f) return false;
     document.getElementById("modal").classList.remove("on");
+    workFrom = null;
     openWork(f);
     return true;
   };
-  const wshut = () => wmodal.classList.remove("on");
+  let workFrom = null;
+  const wshut = () => {
+    if (!wmodal.classList.contains("on")) return;
+    morph(document.getElementById("w-img"), workFrom, () => wmodal.classList.remove("on"));
+    workFrom = null;
+  };
   document.getElementById("wclose").onclick = wshut;
   wmodal.onclick = e => { if (e.target === wmodal) wshut(); };
   document.addEventListener("keydown", e => { if (e.key === "Escape") wshut(); });
@@ -346,7 +372,10 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
       a.append(img, body);
       a.onclick = e => {
         if (e.target.closest(".chip")) return;
-        if (list.classList.contains("no-chips") && list.classList.contains("no-story")) openWork(f);
+        if (list.classList.contains("no-chips") && list.classList.contains("no-story")) {
+          workFrom = img;
+          morph(img, document.getElementById("w-img"), () => openWork(f));
+        }
       };
       g.append(a);
     });
@@ -427,7 +456,10 @@ const VILLAIN = new Set();  // 表示中の枠で敵役のキャラ
       thumb.append(img, nm);
       if (villain) thumb.append(el("span", "vtag", "VILLAIN"));
       card.append(thumb, el("div", "ac", d.actor));
-      card.onclick = () => openChar(i);
+      card.onclick = () => {
+        charFrom = img;
+        morph(img, document.getElementById("m-img"), () => openChar(i));
+      };
       grid.append(card);
     });
     sec.append(head, grid);
