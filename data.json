@@ -1,5 +1,412 @@
 [
  {
+  "id": "xm-wolverine",
+  "jp": "ローガン / ウルヴァリン",
+  "en": "Logan / Wolverine",
+  "actor": "ヒュー・ジャックマン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "アダマンチウムの爪と驚異の治癒能力を持つ、記憶を失った流れ者。",
+  "img": "images/xmen/wolverine.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "ウルヴァリン: X-MEN ZERO (2009)",
+   "X-MEN: ファースト・ジェネレーション (2011)",
+   "ウルヴァリン: SAMURAI (2013)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "LOGAN/ローガン (2017)",
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-professorx",
+  "jp": "チャールズ・エグゼビア / プロフェッサーX",
+  "en": "Charles Xavier / Professor X",
+  "actor": "パトリック・スチュワート",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "恵まれし子らの学園の創設者。人類とミュータントの共存を説く最強のテレパス。",
+  "img": "images/xmen/professorx.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "ウルヴァリン: X-MEN ZERO (2009)",
+   "X-MEN: ファースト・ジェネレーション (2011)",
+   "ウルヴァリン: SAMURAI (2013)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "LOGAN/ローガン (2017)",
+   "デッドプール2 (2018)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-magneto",
+  "jp": "エリック・レーンシャー / マグニートー",
+  "en": "Erik Lehnsherr / Magneto",
+  "actor": "イアン・マッケラン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "磁力を操るブラザーフッドの首領。強制収容所を生き延びた、チャールズの旧友。",
+  "img": "images/xmen/magneto.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: ファースト・ジェネレーション (2011)",
+   "ウルヴァリン: SAMURAI (2013)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-cyclops",
+  "jp": "スコット・サマーズ / サイクロップス",
+  "en": "Scott Summers / Cyclops",
+  "actor": "ジェームズ・マースデン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "目から破壊光線を放つX-MENの現場リーダー。ジーンの恋人。",
+  "img": "images/xmen/cyclops.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "ウルヴァリン: X-MEN ZERO (2009)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "デッドプール2 (2018)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-jean",
+  "jp": "ジーン・グレイ",
+  "en": "Jean Grey",
+  "actor": "ファムケ・ヤンセン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "テレパシーと念動力を持つ医師。内に眠る「フェニックス」の力がやがて目覚める。",
+  "img": "images/xmen/jean.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "ウルヴァリン: SAMURAI (2013)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-storm",
+  "jp": "オロロ・マンロー / ストーム",
+  "en": "Ororo Munroe / Storm",
+  "actor": "ハル・ベリー",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "天候を自在に操るX-MENの中核メンバー。学園では教師も務める。",
+  "img": "images/xmen/storm.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "ウルヴァリン: SAMURAI (2013)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "デッドプール2 (2018)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-rogue",
+  "jp": "マリー / ローグ",
+  "en": "Marie / Rogue",
+  "actor": "アンナ・パキン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "触れた相手の力と生命力を吸い取ってしまう少女。ローガンと出会い学園へ。",
+  "img": "images/xmen/rogue.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: フューチャー&パスト (2014)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-mystique",
+  "jp": "レイヴン・ダークホルム / ミスティーク",
+  "en": "Raven Darkholme / Mystique",
+  "actor": "レベッカ・ローミン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "誰にでも姿を変えられる青い肌の変身能力者。マグニートーの右腕。",
+  "img": "images/xmen/mystique.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: ファースト・ジェネレーション (2011)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-sabretooth",
+  "jp": "セイバートゥース",
+  "en": "Sabretooth",
+  "actor": "タイラー・メイン",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "獣じみた怪力と鋭い爪を持つブラザーフッドの戦闘員。",
+  "img": "images/xmen/sabretooth.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "ウルヴァリン: X-MEN ZERO (2009)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-toad",
+  "jp": "トード",
+  "en": "Toad",
+  "actor": "レイ・パーク",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "長い舌と驚異の跳躍力を持つブラザーフッドの一員。",
+  "img": "images/xmen/toad.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN: フューチャー&パスト (2014)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-iceman",
+  "jp": "ボビー・ドレイク / アイスマン",
+  "en": "Bobby Drake / Iceman",
+  "actor": "ショーン・アシュモア",
+  "debut": "X-MEN (2000)",
+  "group": "xmen",
+  "note": "触れたものを凍らせる学園の生徒。ローグの恋人。",
+  "img": "images/xmen/iceman.jpg",
+  "order": 0,
+  "date": "2000-07-14",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: フューチャー&パスト (2014)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-nightcrawler",
+  "jp": "カート・ワグナー / ナイトクローラー",
+  "en": "Kurt Wagner / Nightcrawler",
+  "actor": "アラン・カミング",
+  "debut": "X-MEN2 (2003)",
+  "group": "xmen",
+  "note": "瞬間移動を操る、敬虔で心優しい青い肌のミュータント。",
+  "img": "images/xmen/nightcrawler.jpg",
+  "order": 1,
+  "date": "2003-05-02",
+  "films": [
+   "X-MEN2 (2003)",
+   "X-MEN: アポカリプス (2016)",
+   "デッドプール2 (2018)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-stryker",
+  "jp": "ウィリアム・ストライカー",
+  "en": "William Stryker",
+  "actor": "ブライアン・コックス",
+  "debut": "X-MEN2 (2003)",
+  "group": "xmen",
+  "note": "ミュータント根絶を企む軍の科学者。ローガンの失われた過去を知る男。",
+  "img": "images/xmen/stryker.jpg",
+  "order": 1,
+  "date": "2003-05-02",
+  "films": [
+   "X-MEN2 (2003)",
+   "ウルヴァリン: X-MEN ZERO (2009)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-pyro",
+  "jp": "ジョン・アラダイス / パイロ",
+  "en": "John Allerdyce / Pyro",
+  "actor": "アーロン・スタンフォード",
+  "debut": "X-MEN2 (2003)",
+  "group": "xmen",
+  "note": "炎を操る学園の生徒。反抗心からマグニートーの側へ寝返る。",
+  "img": "images/xmen/pyro.jpg",
+  "order": 1,
+  "date": "2003-05-02",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-deathstrike",
+  "jp": "ユリコ・オヤマ / レディ・デスストライク",
+  "en": "Yuriko Oyama / Lady Deathstrike",
+  "actor": "ケリー・フー",
+  "debut": "X-MEN2 (2003)",
+  "group": "xmen",
+  "note": "ストライカーに操られる、アダマンチウムの爪を持つ女暗殺者。",
+  "img": "images/xmen/deathstrike.jpg",
+  "order": 1,
+  "date": "2003-05-02",
+  "films": [
+   "X-MEN2 (2003)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-colossus",
+  "jp": "ピョートル・ラスプーチン / コロッサス",
+  "en": "Piotr Rasputin / Colossus",
+  "actor": "ダニエル・クドモア",
+  "debut": "X-MEN2 (2003)",
+  "group": "xmen",
+  "note": "全身を鋼鉄に変える学園の生徒。『デッドプール』では別キャストのCGで登場。",
+  "img": "images/xmen/colossus.jpg",
+  "order": 1,
+  "date": "2003-05-02",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "デッドプール (2016)",
+   "デッドプール2 (2018)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-beast",
+  "jp": "ハンク・マッコイ / ビースト",
+  "en": "Hank McCoy / Beast",
+  "actor": "ケルシー・グラマー",
+  "debut": "X-MEN:ファイナル ディシジョン (2006)",
+  "group": "xmen",
+  "note": "青い毛に覆われた天才科学者。政府のミュータント省長官を務める。",
+  "img": "images/xmen/beast.jpg",
+  "order": 2,
+  "date": "2006-05-26",
+  "films": [
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: ファースト・ジェネレーション (2011)",
+   "X-MEN: フューチャー&パスト (2014)",
+   "X-MEN: アポカリプス (2016)",
+   "デッドプール2 (2018)",
+   "X-MEN: ダーク・フェニックス (2019)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-juggernaut",
+  "jp": "ケイン・マルコ / ジャガーノート",
+  "en": "Cain Marko / Juggernaut",
+  "actor": "ヴィニー・ジョーンズ",
+  "debut": "X-MEN:ファイナル ディシジョン (2006)",
+  "group": "xmen",
+  "note": "一度走り出したら誰にも止められない怪力の大男。",
+  "img": "images/xmen/juggernaut.jpg",
+  "order": 2,
+  "date": "2006-05-26",
+  "films": [
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-angel",
+  "jp": "ウォーレン・ワージントン3世 / エンジェル",
+  "en": "Warren Worthington III / Angel",
+  "actor": "ベン・フォスター",
+  "debut": "X-MEN:ファイナル ディシジョン (2006)",
+  "group": "xmen",
+  "note": "背中に白い翼を持つ青年。父が開発した「キュア」を拒み空へ逃れる。",
+  "img": "images/xmen/angel.jpg",
+  "order": 2,
+  "date": "2006-05-26",
+  "films": [
+   "X-MEN:ファイナル ディシジョン (2006)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-kitty",
+  "jp": "キティ・プライド",
+  "en": "Kitty Pryde",
+  "actor": "エリオット・ペイジ",
+  "debut": "X-MEN:ファイナル ディシジョン (2006)",
+  "group": "xmen",
+  "note": "壁をすり抜ける力を持つ学園の生徒。前2作にも別キャストで短く登場している。",
+  "img": "images/xmen/kitty.jpg",
+  "order": 2,
+  "date": "2006-05-26",
+  "films": [
+   "X-MEN (2000)",
+   "X-MEN2 (2003)",
+   "X-MEN:ファイナル ディシジョン (2006)",
+   "X-MEN: フューチャー&パスト (2014)"
+  ],
+  "series": []
+ },
+ {
   "id": "warmachine",
   "jp": "ジェームズ・ローズ / ウォーマシン",
   "en": "James Rhodes / War Machine",
@@ -8,7 +415,7 @@
   "group": "avengers",
   "note": "米空軍大佐。重火器を積んだ軍用アーマーの操縦者。",
   "img": "images/warmachine.jpg",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -34,7 +441,7 @@
   "group": "founders",
   "note": "天才・億万長者・プレイボーイ・慈善家。MCUの全ての始まり。",
   "img": "images/iron-man.jpg",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -59,7 +466,7 @@
   "group": "support",
   "note": "S.H.I.E.L.D.元長官。アベンジャーズ計画の発案者。",
   "img": "images/nickfury.png",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -89,7 +496,7 @@
   "group": "support",
   "note": "スターク家の運転手兼警護責任者。ピーターの世話役。",
   "img": "images/happy.png",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -112,7 +519,7 @@
   "group": "support",
   "note": "チームを繋いだS.H.I.E.L.D.エージェント。ヒーローの理解者。",
   "img": "images/coulson.jpg",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -134,7 +541,7 @@
   "group": "support",
   "note": "スターク・インダストリーズCEO。トニーの妻にして支え。",
   "img": "images/debut/pepper.jpg",
-  "order": 0,
+  "order": 3,
   "date": "2008-05-02",
   "films": [
    "アイアンマン (2008)",
@@ -156,7 +563,7 @@
   "group": "founders",
   "note": "ガンマ線を浴びた天才科学者。怒りが緑の巨人を呼び覚ます。",
   "img": "images/hulk.jpg",
-  "order": 1,
+  "order": 4,
   "date": "2008-06-13",
   "films": [
    "インクレディブル・ハルク (2008)",
@@ -183,7 +590,7 @@
   "group": "villain",
   "note": "ハルクを追い続けた将軍。米国大統領となり、自らも赤いハルクに変貌する。",
   "img": "images/ross.jpg",
-  "order": 1,
+  "order": 4,
   "date": "2008-06-13",
   "films": [
    "インクレディブル・ハルク (2008)",
@@ -204,7 +611,7 @@
   "group": "villain",
   "note": "バナーの血液で頭脳が肥大化した科学者。『ブレイブ・ニュー・ワールド』で黒幕として再登場。",
   "img": "images/sterns.jpg",
-  "order": 1,
+  "order": 4,
   "date": "2008-06-13",
   "films": [
    "インクレディブル・ハルク (2008)",
@@ -221,7 +628,7 @@
   "group": "founders",
   "note": "レッドルーム出身の元暗殺者。S.H.I.E.L.D.随一のスパイ。",
   "img": "images/widow.jpg",
-  "order": 2,
+  "order": 5,
   "date": "2010-05-07",
   "films": [
    "アイアンマン2 (2010)",
@@ -245,7 +652,7 @@
   "group": "founders",
   "note": "決して的を外さない弓の名手。家族思いの一般人ヒーロー。",
   "img": "images/hawkeye.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -268,7 +675,7 @@
   "group": "founders",
   "note": "アスガルドの雷神。ムジョルニアとストームブレイカーの使い手。",
   "img": "images/thor.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -292,7 +699,7 @@
   "group": "support",
   "note": "全宇宙を見通す目を持つ、ビフレストの門番。",
   "img": "images/heimdall.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -313,7 +720,7 @@
   "group": "mystic",
   "note": "悪戯の神。TVAを経て時の流れを支える存在となった。",
   "img": "images/loki.png",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -337,7 +744,7 @@
   "group": "support",
   "note": "ソーと恋に落ちた天体物理学者。のちにムジョルニアに選ばれ、マイティ・ソーとなる。",
   "img": "images/jane.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -355,7 +762,7 @@
   "group": "support",
   "note": "ジェーンの恩師の天文物理学者。テッセラクト研究に巻き込まれていく。",
   "img": "images/selvig.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -375,7 +782,7 @@
   "group": "support",
   "note": "ジェーンの助手として働いていた学生。のちに天体物理学の博士となる。",
   "img": "images/darcy.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -395,7 +802,7 @@
   "group": "support",
   "note": "アスガルドの女戦士。幼い頃からソーと肩を並べて戦ってきた。",
   "img": "images/sif.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -415,7 +822,7 @@
   "group": "support",
   "note": "ウォリアーズ・スリーの一人。剣の名手で女好きの伊達男。",
   "img": "images/fandral.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -433,7 +840,7 @@
   "group": "support",
   "note": "ウォリアーズ・スリーの一人。寡黙で冷静な戦士。",
   "img": "images/hogun.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -451,7 +858,7 @@
   "group": "support",
   "note": "ウォリアーズ・スリーの一人。大食いで豪快な大男。",
   "img": "images/volstagg.jpg",
-  "order": 3,
+  "order": 6,
   "date": "2011-05-06",
   "films": [
    "マイティ・ソー (2011)",
@@ -469,7 +876,7 @@
   "group": "founders",
   "note": "超人血清で生まれた最初のアベンジャー。不屈の道徳心の象徴。",
   "img": "images/debut/cap.png",
-  "order": 4,
+  "order": 7,
   "date": "2011-07-22",
   "films": [
    "キャプテン・アメリカ ザ・ファースト・アベンジャー (2011)",
@@ -493,7 +900,7 @@
   "group": "support",
   "note": "スターク・インダストリーズの創業者にして、トニーの父。若き日は最先端技術を手がける発明家だった。",
   "img": "images/debut/howard.jpg",
-  "order": 4,
+  "order": 7,
   "date": "2011-07-22",
   "films": [
    "キャプテン・アメリカ ザ・ファースト・アベンジャー (2011)",
@@ -513,7 +920,7 @@
   "group": "avengers",
   "note": "スティーブの親友にして、洗脳された伝説の暗殺者。",
   "img": "images/bucky.jpg",
-  "order": 4,
+  "order": 7,
   "date": "2011-07-22",
   "films": [
    "キャプテン・アメリカ ザ・ファースト・アベンジャー (2011)",
@@ -539,7 +946,7 @@
   "group": "support",
   "note": "SSR将校にしてS.H.I.E.L.D.の創設者。スティーブの生涯の想い人。",
   "img": "images/peggy.png",
-  "order": 4,
+  "order": 7,
   "date": "2011-07-22",
   "films": [
    "キャプテン・アメリカ ザ・ファースト・アベンジャー (2011)",
@@ -560,7 +967,7 @@
   "group": "villain",
   "note": "ヒドラの首魁。血清の失敗作が生んだ骸骨の顔。",
   "img": "images/redskull.png",
-  "order": 4,
+  "order": 7,
   "date": "2011-07-22",
   "films": [
    "キャプテン・アメリカ ザ・ファースト・アベンジャー (2011)",
@@ -577,7 +984,7 @@
   "group": "villain",
   "note": "全生命の半分を消し去った狂気のタイタン。",
   "img": "images/thanos.png",
-  "order": 5,
+  "order": 8,
   "date": "2012-05-04",
   "films": [
    "アベンジャーズ (2012)",
@@ -597,7 +1004,7 @@
   "group": "support",
   "note": "フューリーの右腕を務めたS.H.I.E.L.D.副長官。",
   "img": "images/mariahill.jpg",
-  "order": 5,
+  "order": 8,
   "date": "2012-05-04",
   "films": [
    "アベンジャーズ (2012)",
@@ -620,7 +1027,7 @@
   "group": "villain",
   "note": "AIMの創設者。エクストリミス・ウイルスで超人兵士を生み出し、マンダリンの名を利用した黒幕。",
   "img": "images/killian.jpg",
-  "order": 6,
+  "order": 9,
   "date": "2013-05-03",
   "films": [
    "アイアンマン3 (2013)"
@@ -636,7 +1043,7 @@
   "group": "support",
   "note": "テロリスト「マンダリン」を演じさせられていた売れない役者。",
   "img": "images/trevor.jpg",
-  "order": 6,
+  "order": 9,
   "date": "2013-05-03",
   "films": [
    "アイアンマン3 (2013)",
@@ -655,7 +1062,7 @@
   "group": "support",
   "note": "エクストリミスを開発した植物学者。トニーの元恋人。",
   "img": "images/maya.jpg",
-  "order": 6,
+  "order": 9,
   "date": "2013-05-03",
   "films": [
    "アイアンマン3 (2013)"
@@ -671,7 +1078,7 @@
   "group": "newgen",
   "note": "テネシーの田舎町でトニーを助けた、機械好きの少年。",
   "img": "images/harley.jpg",
-  "order": 6,
+  "order": 9,
   "date": "2013-05-03",
   "films": [
    "アイアンマン3 (2013)",
@@ -688,7 +1095,7 @@
   "group": "avengers",
   "note": "元ファルコン。盾を受け継いだ2代目キャプテン・アメリカ。",
   "img": "images/falcon.jpg",
-  "order": 7,
+  "order": 10,
   "date": "2014-04-04",
   "films": [
    "キャプテン・アメリカ ウィンター・ソルジャー (2014)",
@@ -712,7 +1119,7 @@
   "group": "guardians",
   "note": "サノスに育てられた「銀河最強の女戦士」。",
   "img": "images/gamora.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -732,7 +1139,7 @@
   "group": "guardians",
   "note": "「私はグルート」しか言わない樹木型ヒューマノイド。",
   "img": "images/groot.png",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -753,7 +1160,7 @@
   "group": "guardians",
   "note": "比喩が通じない破壊王。家族の仇をサノスに求めた戦士。",
   "img": "images/drax.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -774,7 +1181,7 @@
   "group": "guardians",
   "note": "サノスに改造された義娘。ガモーラの義姉妹。",
   "img": "images/nebula.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -795,7 +1202,7 @@
   "group": "guardians",
   "note": "地球生まれの宇宙のならず者。ガーディアンズのリーダー。",
   "img": "images/starlord.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -816,7 +1223,7 @@
   "group": "guardians",
   "note": "改造されたアライグマ。天才メカニックにして重火器マニア。",
   "img": "images/rocket.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -837,7 +1244,7 @@
   "group": "villain",
   "note": "クリー帝国の狂信的な戦士。パワー・ストーンを求めた。",
   "img": "images/ronan.jpg",
-  "order": 8,
+  "order": 11,
   "date": "2014-08-01",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー (2014)",
@@ -854,7 +1261,7 @@
   "group": "villain",
   "note": "トニーが生んだ人類滅亡を望む人工知能。",
   "img": "images/ultron.jpg",
-  "order": 9,
+  "order": 12,
   "date": "2015-05-01",
   "films": [
    "アベンジャーズ/エイジ・オブ・ウルトロン (2015)"
@@ -872,7 +1279,7 @@
   "group": "avengers",
   "note": "カオス・マジックを操る最強クラスの魔女。",
   "img": "images/debut/scarletwitch.jpg",
-  "order": 9,
+  "order": 12,
   "date": "2015-05-01",
   "films": [
    "キャプテン・アメリカ ウィンター・ソルジャー (2014)",
@@ -896,7 +1303,7 @@
   "group": "avengers",
   "note": "ワンダの双子の兄。目にも止まらぬ超高速で走る。",
   "img": "images/pietro.jpg",
-  "order": 9,
+  "order": 12,
   "date": "2015-05-01",
   "films": [
    "キャプテン・アメリカ ウィンター・ソルジャー (2014)",
@@ -915,7 +1322,7 @@
   "group": "avengers",
   "note": "マインド・ストーンから生まれた人造生命体。",
   "img": "images/vision.jpg",
-  "order": 9,
+  "order": 12,
   "date": "2015-05-01",
   "films": [
    "アベンジャーズ/エイジ・オブ・ウルトロン (2015)",
@@ -936,7 +1343,7 @@
   "group": "newgen",
   "note": "スコット・ラングの一人娘。父が何より大切に想う存在。",
   "img": "images/debut/cassie.jpg",
-  "order": 10,
+  "order": 13,
   "date": "2015-07-17",
   "films": [
    "アントマン (2015)",
@@ -955,7 +1362,7 @@
   "group": "avengers",
   "note": "元泥棒の心優しい父親。ピム粒子で自在にサイズを変える。",
   "img": "images/antman.png",
-  "order": 10,
+  "order": 13,
   "date": "2015-07-17",
   "films": [
    "アントマン (2015)",
@@ -975,7 +1382,7 @@
   "group": "support",
   "note": "ピム粒子の発明者にして初代アントマン。",
   "img": "images/hankpym.jpg",
-  "order": 10,
+  "order": 13,
   "date": "2015-07-17",
   "films": [
    "アントマン (2015)",
@@ -994,13 +1401,100 @@
   "group": "avengers",
   "note": "ピム家の後継者。飛行とブラストを備えた戦闘のプロ。",
   "img": "images/debut/wasp.jpg",
-  "order": 10,
+  "order": 13,
   "date": "2015-07-17",
   "films": [
    "アントマン (2015)",
    "アントマン&ワスプ (2018)",
    "アベンジャーズ/エンドゲーム (2019)",
    "アントマン&ワスプ: クアントマニア (2023)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-deadpool",
+  "jp": "ウェイド・ウィルソン / デッドプール",
+  "en": "Wade Wilson / Deadpool",
+  "actor": "ライアン・レイノルズ",
+  "debut": "デッドプール (2016)",
+  "group": "xmen",
+  "note": "人体実験で不死身の体を得た元傭兵。第四の壁を越えて観客に話しかける。",
+  "img": "images/xmen/deadpool.jpg",
+  "order": 14,
+  "date": "2016-02-12",
+  "films": [
+   "デッドプール (2016)",
+   "デッドプール2 (2018)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-vanessa",
+  "jp": "ヴァネッサ",
+  "en": "Vanessa Carlysle",
+  "actor": "モリーナ・バッカリン",
+  "debut": "デッドプール (2016)",
+  "group": "xmen",
+  "note": "ウェイドの恋人。彼が全てを懸けて守ろうとする存在。",
+  "img": "images/xmen/vanessa.jpg",
+  "order": 14,
+  "date": "2016-02-12",
+  "films": [
+   "デッドプール (2016)",
+   "デッドプール2 (2018)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-weasel",
+  "jp": "ウィーゼル",
+  "en": "Weasel",
+  "actor": "T・J・ミラー",
+  "debut": "デッドプール (2016)",
+  "group": "xmen",
+  "note": "傭兵が集うバーの店主にして、ウェイドの悪友。",
+  "img": "images/xmen/weasel.jpg",
+  "order": 14,
+  "date": "2016-02-12",
+  "films": [
+   "デッドプール (2016)",
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-ajax",
+  "jp": "フランシス / エイジャックス",
+  "en": "Francis / Ajax",
+  "actor": "エド・スクライン",
+  "debut": "デッドプール (2016)",
+  "group": "xmen",
+  "note": "痛みを感じない人体実験の首謀者。ウェイドを怪物に変えた男。",
+  "img": "images/xmen/ajax.jpg",
+  "order": 14,
+  "date": "2016-02-12",
+  "films": [
+   "デッドプール (2016)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-negasonic",
+  "jp": "ネガソニック・ティーンエイジ・ウォーヘッド",
+  "en": "Negasonic Teenage Warhead",
+  "actor": "ブリアナ・ヒルデブランド",
+  "debut": "デッドプール (2016)",
+  "group": "xmen",
+  "note": "全身から爆発的なエネルギーを放つ、無愛想なX-MEN研修生。",
+  "img": "images/xmen/negasonic.jpg",
+  "order": 14,
+  "date": "2016-02-12",
+  "films": [
+   "デッドプール (2016)",
+   "デッドプール2 (2018)",
+   "デッドプール&ウルヴァリン (2024)"
   ],
   "series": []
  },
@@ -1013,7 +1507,7 @@
   "group": "wakanda",
   "note": "ワカンダ国王にして、ハート形ハーブの力を宿す守護者。",
   "img": "images/tchalla.jpg",
-  "order": 11,
+  "order": 15,
   "date": "2016-05-06",
   "films": [
    "シビル・ウォー/キャプテン・アメリカ (2016)",
@@ -1032,7 +1526,7 @@
   "group": "avengers",
   "note": "クイーンズの親愛なる隣人。大いなる力には大いなる責任が伴う。",
   "img": "images/debut/spiderman.jpg",
-  "order": 11,
+  "order": 15,
   "date": "2016-05-06",
   "films": [
    "アイアンマン2 (2010)",
@@ -1055,7 +1549,7 @@
   "group": "villain",
   "note": "超人を憎むソコヴィアの元大佐。アベンジャーズを内側から崩した。",
   "img": "images/zemo.jpg",
-  "order": 11,
+  "order": 15,
   "date": "2016-05-06",
   "films": [
    "シビル・ウォー/キャプテン・アメリカ (2016)"
@@ -1073,7 +1567,7 @@
   "group": "support",
   "note": "CIAの副長官補。ワカンダに命を救われ、ティ・チャラの心強い味方となる。",
   "img": "images/everett.jpg",
-  "order": 11,
+  "order": 15,
   "date": "2016-05-06",
   "films": [
    "シビル・ウォー/キャプテン・アメリカ (2016)",
@@ -1093,7 +1587,7 @@
   "group": "mystic",
   "note": "カマー・タージの司書から昇りつめた、現ソーサラー・スプリーム。",
   "img": "images/wong.jpg",
-  "order": 12,
+  "order": 16,
   "date": "2016-11-04",
   "films": [
    "ドクター・ストレンジ (2016)",
@@ -1116,7 +1610,7 @@
   "group": "mystic",
   "note": "数百年を生きた前ソーサラー・スプリーム。ストレンジの師。",
   "img": "images/ancientone.png",
-  "order": 12,
+  "order": 16,
   "date": "2016-11-04",
   "films": [
    "ドクター・ストレンジ (2016)"
@@ -1132,7 +1626,7 @@
   "group": "mystic",
   "note": "元天才外科医。時間を操るアガモットの目の守護者。",
   "img": "images/strange.jpg",
-  "order": 12,
+  "order": 16,
   "date": "2016-11-04",
   "films": [
    "ドクター・ストレンジ (2016)",
@@ -1153,10 +1647,60 @@
   "group": "villain",
   "note": "時間の存在しないダーク・ディメンションの支配者。",
   "img": "images/dormammu.png",
-  "order": 12,
+  "order": 16,
   "date": "2016-11-04",
   "films": [
    "ドクター・ストレンジ (2016)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-laura",
+  "jp": "ローラ / X-23",
+  "en": "Laura / X-23",
+  "actor": "ダフネ・キーン",
+  "debut": "LOGAN/ローガン (2017)",
+  "group": "xmen",
+  "note": "ローガンの遺伝子から生まれた少女。同じアダマンチウムの爪を持つ。",
+  "img": "images/xmen/laura.jpg",
+  "order": 17,
+  "date": "2017-03-03",
+  "films": [
+   "LOGAN/ローガン (2017)",
+   "デッドプール&ウルヴァリン (2024)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-caliban",
+  "jp": "キャリバン",
+  "en": "Caliban",
+  "actor": "スティーヴン・マーチャント",
+  "debut": "LOGAN/ローガン (2017)",
+  "group": "xmen",
+  "note": "ミュータントを探知できる、日光に弱いアルビノのミュータント。ローガンと共にチャールズを世話する。",
+  "img": "images/xmen/caliban.jpg",
+  "order": 17,
+  "date": "2017-03-03",
+  "films": [
+   "X-MEN: アポカリプス (2016)",
+   "LOGAN/ローガン (2017)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-pierce",
+  "jp": "ドナルド・ピアース",
+  "en": "Donald Pierce",
+  "actor": "ボイド・ホルブルック",
+  "debut": "LOGAN/ローガン (2017)",
+  "group": "xmen",
+  "note": "機械の義手を持つ私兵部隊「リーヴァーズ」のリーダー。",
+  "img": "images/xmen/pierce.jpg",
+  "order": 17,
+  "date": "2017-03-03",
+  "films": [
+   "LOGAN/ローガン (2017)"
   ],
   "series": []
  },
@@ -1169,7 +1713,7 @@
   "group": "villain",
   "note": "星そのものであるセレスティアル。クイルの実父。",
   "img": "images/ego.png",
-  "order": 13,
+  "order": 18,
   "date": "2017-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: リミックス (2017)"
@@ -1185,7 +1729,7 @@
   "group": "guardians",
   "note": "触れた相手の感情を読み取り操るエンパス。",
   "img": "images/mantis.jpg",
-  "order": 13,
+  "order": 18,
   "date": "2017-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: リミックス (2017)",
@@ -1205,7 +1749,7 @@
   "group": "villain",
   "note": "チタウリ技術で武装した、労働者階級の武器商人。",
   "img": "images/vulture.jpg",
-  "order": 14,
+  "order": 19,
   "date": "2017-07-07",
   "films": [
    "スパイダーマン: ホームカミング (2017)"
@@ -1221,7 +1765,7 @@
   "group": "newgen",
   "note": "ピーターの親友。レゴとメカ好きの相棒で、何かと巻き込まれる。",
   "img": "images/debut/ned.jpg",
-  "order": 14,
+  "order": 19,
   "date": "2017-07-07",
   "films": [
    "スパイダーマン: ホームカミング (2017)",
@@ -1242,7 +1786,7 @@
   "group": "newgen",
   "note": "ミッドタウン高校の同級生。皮肉屋で、いつも本を読みながら周りをよく見ている。",
   "img": "images/debut/mj.jpg",
-  "order": 14,
+  "order": 19,
   "date": "2017-07-07",
   "films": [
    "スパイダーマン: ホームカミング (2017)",
@@ -1261,7 +1805,7 @@
   "group": "villain",
   "note": "オーディンの長女にして死の女神。アスガルドの真の後継者。",
   "img": "images/hela.png",
-  "order": 15,
+  "order": 20,
   "date": "2017-11-03",
   "films": [
    "マイティ・ソー バトルロイヤル (2017)"
@@ -1277,7 +1821,7 @@
   "group": "support",
   "note": "アスガルドの伝説的戦士団の生き残り。新アスガルドの王。",
   "img": "images/valkyrie.png",
-  "order": 15,
+  "order": 20,
   "date": "2017-11-03",
   "films": [
    "マイティ・ソー バトルロイヤル (2017)",
@@ -1296,7 +1840,7 @@
   "group": "guardians",
   "note": "サカールの闘技場でソーと出会った、岩でできたクロナン星人。穏やかで話好き。",
   "img": "images/korg.jpg",
-  "order": 15,
+  "order": 20,
   "date": "2017-11-03",
   "films": [
    "マイティ・ソー バトルロイヤル (2017)",
@@ -1314,7 +1858,7 @@
   "group": "villain",
   "note": "王位を狙う元特殊部隊員。MCU屈指の共感を呼ぶ悪役。",
   "img": "images/killmonger.jpg",
-  "order": 16,
+  "order": 21,
   "date": "2018-02-16",
   "films": [
    "ブラックパンサー (2018)",
@@ -1331,7 +1875,7 @@
   "group": "wakanda",
   "note": "王の親衛隊ドーラ・ミラージュの将軍。槍の達人。",
   "img": "images/okoye.jpg",
-  "order": 16,
+  "order": 21,
   "date": "2018-02-16",
   "films": [
    "ブラックパンサー (2018)",
@@ -1350,13 +1894,78 @@
   "group": "wakanda",
   "note": "ワカンダの天才技術者。兄の意志を継いだ2代目パンサー。",
   "img": "images/shuri.jpg",
-  "order": 16,
+  "order": 21,
   "date": "2018-02-16",
   "films": [
    "ブラックパンサー (2018)",
    "アベンジャーズ/インフィニティ・ウォー (2018)",
    "アベンジャーズ/エンドゲーム (2019)",
    "ブラックパンサー/ワカンダ・フォーエバー (2022)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-cable",
+  "jp": "ネイサン・サマーズ / ケーブル",
+  "en": "Nathan Summers / Cable",
+  "actor": "ジョシュ・ブローリン",
+  "debut": "デッドプール2 (2018)",
+  "group": "xmen",
+  "note": "家族の仇を討つため未来からやって来た、機械化された兵士。",
+  "img": "images/xmen/cable.jpg",
+  "order": 22,
+  "date": "2018-05-18",
+  "films": [
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-domino",
+  "jp": "ドミノ",
+  "en": "Domino",
+  "actor": "ザジー・ビーツ",
+  "debut": "デッドプール2 (2018)",
+  "group": "xmen",
+  "note": "「幸運」そのものを能力とする傭兵。X-フォースの一員。",
+  "img": "images/xmen/domino.jpg",
+  "order": 22,
+  "date": "2018-05-18",
+  "films": [
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-firefist",
+  "jp": "ラッセル・コリンズ / ファイアフィスト",
+  "en": "Russell Collins / Firefist",
+  "actor": "ジュリアン・デニソン",
+  "debut": "デッドプール2 (2018)",
+  "group": "xmen",
+  "note": "拳から炎を放つ、孤児院育ちの少年。",
+  "img": "images/xmen/firefist.jpg",
+  "order": 22,
+  "date": "2018-05-18",
+  "films": [
+   "デッドプール2 (2018)"
+  ],
+  "series": []
+ },
+ {
+  "id": "xm-yukio",
+  "jp": "ユキオ",
+  "en": "Yukio",
+  "actor": "忽那汐里",
+  "debut": "デッドプール2 (2018)",
+  "group": "xmen",
+  "note": "ネガソニックの恋人。いつも明るく「ハーイ、ウェイド！」と挨拶する。",
+  "img": "images/xmen/yukio.jpg",
+  "order": 22,
+  "date": "2018-05-18",
+  "films": [
+   "デッドプール2 (2018)",
+   "デッドプール&ウルヴァリン (2024)"
   ],
   "series": []
  },
@@ -1369,7 +1978,7 @@
   "group": "thunderbolts",
   "note": "量子事故で身体が不安定になった、物体をすり抜ける工作員。",
   "img": "images/ghost.jpg",
-  "order": 17,
+  "order": 23,
   "date": "2018-07-06",
   "films": [
    "アントマン&ワスプ (2018)",
@@ -1386,7 +1995,7 @@
   "group": "avengers",
   "note": "テッセラクトの力を宿す元空軍パイロット。宇宙最強格。",
   "img": "images/captainmarvel.png",
-  "order": 18,
+  "order": 24,
   "date": "2019-03-08",
   "films": [
    "キャプテン・マーベル (2019)",
@@ -1407,7 +2016,7 @@
   "group": "support",
   "note": "キャロルの親友の空軍パイロット。モニカの母。",
   "img": "images/maria.jpg",
-  "order": 18,
+  "order": 24,
   "date": "2019-03-08",
   "films": [
    "キャプテン・マーベル (2019)",
@@ -1424,7 +2033,7 @@
   "group": "cosmic",
   "note": "故郷を追われたスクラル人の指導者。変身能力を持つ。",
   "img": "images/talos.png",
-  "order": 18,
+  "order": 24,
   "date": "2019-03-08",
   "films": [
    "キャプテン・マーベル (2019)",
@@ -1443,7 +2052,7 @@
   "group": "villain",
   "note": "幻影技術で英雄を演じた、元スターク社のエンジニア。",
   "img": "images/mysterio.png",
-  "order": 19,
+  "order": 25,
   "date": "2019-07-02",
   "films": [
    "スパイダーマン: ファー・フロム・ホーム (2019)"
@@ -1459,7 +2068,7 @@
   "group": "mystic",
   "note": "ウエストビューに潜んでいた数百年を生きる魔女。ワンダの力を狙う。",
   "img": "images/agatha.jpg",
-  "order": 20,
+  "order": 26,
   "date": "2021-01-15",
   "films": [],
   "series": [
@@ -1477,7 +2086,7 @@
   "group": "cosmic",
   "note": "S.W.O.R.D.のエージェント。キャロルを慕っていた少女が成長した姿。",
   "img": "images/monica.png",
-  "order": 20,
+  "order": 26,
   "date": "2021-01-15",
   "films": [
    "キャプテン・マーベル (2019)",
@@ -1496,7 +2105,7 @@
   "group": "thunderbolts",
   "note": "政府が選んだ新キャプテン・アメリカ。血清に手を出し盾を汚した。",
   "img": "images/usagent.png",
-  "order": 21,
+  "order": 27,
   "date": "2021-03-19",
   "films": [
    "サンダーボルツ* (2025)"
@@ -1514,7 +2123,7 @@
   "group": "support",
   "note": "CIA長官。訳ありの人材を集めて裏で動かす策士。",
   "img": "images/valentina.jpg",
-  "order": 21,
+  "order": 27,
   "date": "2021-03-19",
   "films": [
    "ブラック・ウィドウ (2021)",
@@ -1535,7 +2144,7 @@
   "group": "support",
   "note": "朝鮮戦争の英雄にして、歴史から消された黒人のスーパーソルジャー。",
   "img": "images/isaiah.jpg",
-  "order": 21,
+  "order": 27,
   "date": "2021-03-19",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -1553,7 +2162,7 @@
   "group": "avengers",
   "note": "サムの相棒の空軍中尉。2代目ファルコンとして翼を受け継いだ。",
   "img": "images/torres.jpg",
-  "order": 21,
+  "order": 27,
   "date": "2021-03-19",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -1571,7 +2180,7 @@
   "group": "tva",
   "note": "TVAから逃げ続けてきた女性のロキの変異体。",
   "img": "images/sylvie.png",
-  "order": 22,
+  "order": 28,
   "date": "2021-06-09",
   "films": [],
   "series": [
@@ -1587,7 +2196,7 @@
   "group": "tva",
   "note": "変異体を追うTVAの分析官。ジェットスキーをこよなく愛する。",
   "img": "images/mobius.jpg",
-  "order": 22,
+  "order": 28,
   "date": "2021-06-09",
   "films": [
    "アントマン&ワスプ: クアントマニア (2023)"
@@ -1605,7 +2214,7 @@
   "group": "tva",
   "note": "TVAの判事。時間軍の真実を知りながら組織を守る。",
   "img": "images/renslayer.jpg",
-  "order": 22,
+  "order": 28,
   "date": "2021-06-09",
   "films": [],
   "series": [
@@ -1621,7 +2230,7 @@
   "group": "tva",
   "note": "TVAの精鋭ハンター。シルヴィとの出会いで組織に疑念を抱く。",
   "img": "images/b15.jpg",
-  "order": 22,
+  "order": 28,
   "date": "2021-06-09",
   "films": [
    "デッドプール&ウルヴァリン (2024)"
@@ -1639,7 +2248,7 @@
   "group": "tva",
   "note": "TVAの案内役を務める時計型のアニメキャラクター。",
   "img": "images/missminutes.jpg",
-  "order": 22,
+  "order": 28,
   "date": "2021-06-09",
   "films": [],
   "series": [
@@ -1655,7 +2264,7 @@
   "group": "newgen",
   "note": "ソ連版キャプテン・アメリカを自称する、陽気な超人。",
   "img": "images/redguardian.jpg",
-  "order": 23,
+  "order": 29,
   "date": "2021-07-09",
   "films": [
    "ブラック・ウィドウ (2021)",
@@ -1672,7 +2281,7 @@
   "group": "newgen",
   "note": "ナターシャの妹分。皮肉屋で腕利きの元ウィドウ。",
   "img": "images/yelena.jpg",
-  "order": 23,
+  "order": 29,
   "date": "2021-07-09",
   "films": [
    "ブラック・ウィドウ (2021)",
@@ -1692,7 +2301,7 @@
   "group": "thunderbolts",
   "note": "相手の戦い方を瞬時にコピーする、レッドルームの兵器。",
   "img": "images/taskmaster.jpg",
-  "order": 23,
+  "order": 29,
   "date": "2021-07-09",
   "films": [
    "ブラック・ウィドウ (2021)",
@@ -1709,7 +2318,7 @@
   "group": "newgen",
   "note": "テン・リングスを受け継いだ武術の達人。",
   "img": "images/shangchi.jpg",
-  "order": 24,
+  "order": 30,
   "date": "2021-09-03",
   "films": [
    "シャン・チー/テン・リングスの伝説 (2021)"
@@ -1725,7 +2334,7 @@
   "group": "newgen",
   "note": "シャン・チーの親友。ホテルの駐車係から、弓を操る戦士へ成長する。",
   "img": "images/katy.jpg",
-  "order": 24,
+  "order": 30,
   "date": "2021-09-03",
   "films": [
    "シャン・チー/テン・リングスの伝説 (2021)"
@@ -1741,7 +2350,7 @@
   "group": "villain",
   "note": "千年を生きたテン・リングスの支配者。シャン・チーの父。",
   "img": "images/wenwu.jpg",
-  "order": 24,
+  "order": 30,
   "date": "2021-09-03",
   "films": [
    "シャン・チー/テン・リングスの伝説 (2021)"
@@ -1757,7 +2366,7 @@
   "group": "cosmic",
   "note": "眼から宇宙エネルギーを放つ、エターナルズ最強の戦士。",
   "img": "images/ikaris.jpg",
-  "order": 25,
+  "order": 31,
   "date": "2021-11-05",
   "films": [
    "エターナルズ (2021)"
@@ -1773,7 +2382,7 @@
   "group": "cosmic",
   "note": "宇宙エネルギーであらゆる武器を生み出す歴戦の戦士。",
   "img": "images/thena.jpg",
-  "order": 25,
+  "order": 31,
   "date": "2021-11-05",
   "films": [
    "エターナルズ (2021)"
@@ -1789,7 +2398,7 @@
   "group": "cosmic",
   "note": "物質を変換する力を持つエターナルズ。人類を愛する不死の存在。",
   "img": "images/sersi.jpg",
-  "order": 25,
+  "order": 31,
   "date": "2021-11-05",
   "films": [
    "エターナルズ (2021)"
@@ -1805,7 +2414,7 @@
   "group": "newgen",
   "note": "クリントに憧れて弓を磨いた大富豪の娘。2代目ホークアイ。",
   "img": "images/katebishop.jpg",
-  "order": 26,
+  "order": 32,
   "date": "2021-11-24",
   "films": [
    "マーベルズ (2023)"
@@ -1823,7 +2432,7 @@
   "group": "newgen",
   "note": "相手の動きを完璧に再現する、ろう者の戦士。ジャージ・マフィアの若きリーダー。",
   "img": "images/echo.jpg",
-  "order": 26,
+  "order": 32,
   "date": "2021-11-24",
   "films": [],
   "series": [
@@ -1840,7 +2449,7 @@
   "group": "villain",
   "note": "ニューヨークの裏社会を牛耳る巨漢の犯罪王。",
   "img": "images/kingpin.jpg",
-  "order": 26,
+  "order": 32,
   "date": "2021-11-24",
   "films": [],
   "series": [
@@ -1859,7 +2468,7 @@
   "group": "support",
   "note": "ケイトの母。警備会社を率いる実業家で、フィスクと裏で繋がっていた。",
   "img": "images/eleanor.jpg",
-  "order": 26,
+  "order": 32,
   "date": "2021-11-24",
   "films": [],
   "series": [
@@ -1875,7 +2484,7 @@
   "group": "support",
   "note": "エレノアの婚約者。剣術の達人で、怪しいが憎めない男。",
   "img": "images/jack.jpg",
-  "order": 26,
+  "order": 32,
   "date": "2021-11-24",
   "films": [],
   "series": [
@@ -1892,7 +2501,7 @@
   "group": "villain",
   "note": "別次元から現れた、狂気に囚われたオズコープの創業者。",
   "img": "images/goblin.png",
-  "order": 27,
+  "order": 33,
   "date": "2021-12-17",
   "films": [
    "スパイダーマン: ノー・ウェイ・ホーム (2021)"
@@ -1908,7 +2517,7 @@
   "group": "newgen",
   "note": "キャプテン・マーベルの大ファンの高校生。光の力を操る。",
   "img": "images/kamala.jpg",
-  "order": 28,
+  "order": 34,
   "date": "2022-06-08",
   "films": [
    "マーベルズ (2023)"
@@ -1926,7 +2535,7 @@
   "group": "villain",
   "note": "ネクロソードを手に、全ての神の抹殺を誓った男。",
   "img": "images/gorr.png",
-  "order": 29,
+  "order": 35,
   "date": "2022-07-08",
   "films": [
    "ソー: ラブ&サンダー (2022)"
@@ -1942,7 +2551,7 @@
   "group": "wakanda",
   "note": "海底王国タロカンを統べる有翼の王。",
   "img": "images/namor.png",
-  "order": 30,
+  "order": 36,
   "date": "2022-11-11",
   "films": [
    "ブラックパンサー/ワカンダ・フォーエバー (2022)"
@@ -1958,7 +2567,7 @@
   "group": "villain",
   "note": "無数の時間線を征服してきた、多元宇宙規模の脅威。",
   "img": "images/kang.jpg",
-  "order": 31,
+  "order": 37,
   "date": "2023-02-17",
   "films": [
    "アントマン&ワスプ: クアントマニア (2023)"
@@ -1976,7 +2585,7 @@
   "group": "guardians",
   "note": "ソヴリンが生み出した「完璧な」人造生命体。世間知らずで力任せ。",
   "img": "images/warlock.jpg",
-  "order": 32,
+  "order": 38,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -1992,7 +2601,7 @@
   "group": "villain",
   "note": "完璧な社会を作るため生物の改造を繰り返す科学者。ロケットの創造主。",
   "img": "images/highevo.jpg",
-  "order": 32,
+  "order": 38,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -2008,7 +2617,7 @@
   "group": "guardians",
   "note": "ロケットと同じ実験施設にいたカワウソ。彼の最初の友達。",
   "img": "images/lylla.jpg",
-  "order": 32,
+  "order": 38,
   "date": "2023-05-05",
   "films": [
    "ガーディアンズ・オブ・ギャラクシー: VOLUME 3 (2023)"
@@ -2024,7 +2633,7 @@
   "group": "villain",
   "note": "滅びかけたクリー帝国の指導者。故郷を救うため他の惑星から資源を奪う。",
   "img": "images/darbenn.jpg",
-  "order": 33,
+  "order": 39,
   "date": "2023-11-10",
   "films": [
    "マーベルズ (2023)"
@@ -2040,7 +2649,7 @@
   "group": "newgen",
   "note": "不死身の口達者。第四の壁を平気でぶち抜く。",
   "img": "images/deadpool.png",
-  "order": 34,
+  "order": 40,
   "date": "2024-07-26",
   "films": [
    "デッドプール&ウルヴァリン (2024)"
@@ -2056,7 +2665,7 @@
   "group": "newgen",
   "note": "アダマンチウムの爪と高速治癒能力を持つミュータント。",
   "img": "images/wolverine.png",
-  "order": 34,
+  "order": 40,
   "date": "2024-07-26",
   "films": [
    "デッドプール&ウルヴァリン (2024)"
@@ -2072,7 +2681,7 @@
   "group": "support",
   "note": "元ウィドウの大統領補佐官。ロス大統領の側近。",
   "img": "images/ruth.jpg",
-  "order": 35,
+  "order": 41,
   "date": "2025-02-14",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -2088,7 +2697,7 @@
   "group": "villain",
   "note": "サーペント・ソサエティを率いる傭兵。",
   "img": "images/sidewinder.jpg",
-  "order": 35,
+  "order": 41,
   "date": "2025-02-14",
   "films": [
    "キャプテン・アメリカ: ブレイブ・ニュー・ワールド (2025)"
@@ -2104,7 +2713,7 @@
   "group": "thunderbolts",
   "note": "超人実験の唯一の成功例。光と闇（ヴォイド）を内に抱える青年。",
   "img": "images/bob.jpg",
-  "order": 36,
+  "order": 42,
   "date": "2025-05-02",
   "films": [
    "サンダーボルツ* (2025)"
@@ -2120,7 +2729,7 @@
   "group": "support",
   "note": "ヴァレンティーナの有能なアシスタント。",
   "img": "images/mel.jpg",
-  "order": 36,
+  "order": 42,
   "date": "2025-05-02",
   "films": [
    "サンダーボルツ* (2025)"
@@ -2136,7 +2745,7 @@
   "group": "fantastic4",
   "note": "全身を自在に伸ばす天才科学者。ファンタスティック4のリーダー。",
   "img": "images/reed.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2152,7 +2761,7 @@
   "group": "fantastic4",
   "note": "透明化とフォースフィールドを操る、チームの要。リードの妻。",
   "img": "images/sue.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2168,7 +2777,7 @@
   "group": "fantastic4",
   "note": "全身を炎に変えて空を飛ぶ、スーの弟。",
   "img": "images/johnny.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2184,7 +2793,7 @@
   "group": "fantastic4",
   "note": "岩の体を持つ怪力の男。心優しいチームの兄貴分。",
   "img": "images/ben.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2200,7 +2809,7 @@
   "group": "cosmic",
   "note": "ギャラクタスに仕え、食らう星を探す銀色の伝令。",
   "img": "images/surfer.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
@@ -2216,619 +2825,10 @@
   "group": "villain",
   "note": "惑星を喰らう宇宙的存在。地球に狙いを定める。",
   "img": "images/galactus.jpg",
-  "order": 37,
+  "order": 43,
   "date": "2025-07-25",
   "films": [
    "ファンタスティック4: ファースト・ステップ (2025)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-wolverine",
-  "jp": "ローガン / ウルヴァリン",
-  "en": "Logan / Wolverine",
-  "actor": "ヒュー・ジャックマン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "アダマンチウムの爪と驚異の治癒能力を持つ、記憶を失った流れ者。",
-  "img": "images/xmen/wolverine.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "ウルヴァリン: X-MEN ZERO (2009)",
-   "X-MEN: ファースト・ジェネレーション (2011)",
-   "ウルヴァリン: SAMURAI (2013)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "LOGAN/ローガン (2017)",
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-professorx",
-  "jp": "チャールズ・エグゼビア / プロフェッサーX",
-  "en": "Charles Xavier / Professor X",
-  "actor": "パトリック・スチュワート",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "恵まれし子らの学園の創設者。人類とミュータントの共存を説く最強のテレパス。",
-  "img": "images/xmen/professorx.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "ウルヴァリン: X-MEN ZERO (2009)",
-   "X-MEN: ファースト・ジェネレーション (2011)",
-   "ウルヴァリン: SAMURAI (2013)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "LOGAN/ローガン (2017)",
-   "デッドプール2 (2018)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-magneto",
-  "jp": "エリック・レーンシャー / マグニートー",
-  "en": "Erik Lehnsherr / Magneto",
-  "actor": "イアン・マッケラン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "磁力を操るブラザーフッドの首領。強制収容所を生き延びた、チャールズの旧友。",
-  "img": "images/xmen/magneto.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: ファースト・ジェネレーション (2011)",
-   "ウルヴァリン: SAMURAI (2013)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-cyclops",
-  "jp": "スコット・サマーズ / サイクロップス",
-  "en": "Scott Summers / Cyclops",
-  "actor": "ジェームズ・マースデン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "目から破壊光線を放つX-MENの現場リーダー。ジーンの恋人。",
-  "img": "images/xmen/cyclops.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "ウルヴァリン: X-MEN ZERO (2009)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "デッドプール2 (2018)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-jean",
-  "jp": "ジーン・グレイ",
-  "en": "Jean Grey",
-  "actor": "ファムケ・ヤンセン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "テレパシーと念動力を持つ医師。内に眠る「フェニックス」の力がやがて目覚める。",
-  "img": "images/xmen/jean.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "ウルヴァリン: SAMURAI (2013)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-storm",
-  "jp": "オロロ・マンロー / ストーム",
-  "en": "Ororo Munroe / Storm",
-  "actor": "ハル・ベリー",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "天候を自在に操るX-MENの中核メンバー。学園では教師も務める。",
-  "img": "images/xmen/storm.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "ウルヴァリン: SAMURAI (2013)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "デッドプール2 (2018)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-rogue",
-  "jp": "マリー / ローグ",
-  "en": "Marie / Rogue",
-  "actor": "アンナ・パキン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "触れた相手の力と生命力を吸い取ってしまう少女。ローガンと出会い学園へ。",
-  "img": "images/xmen/rogue.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: フューチャー&パスト (2014)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-mystique",
-  "jp": "レイヴン・ダークホルム / ミスティーク",
-  "en": "Raven Darkholme / Mystique",
-  "actor": "レベッカ・ローミン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "誰にでも姿を変えられる青い肌の変身能力者。マグニートーの右腕。",
-  "img": "images/xmen/mystique.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: ファースト・ジェネレーション (2011)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-sabretooth",
-  "jp": "セイバートゥース",
-  "en": "Sabretooth",
-  "actor": "タイラー・メイン",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "獣じみた怪力と鋭い爪を持つブラザーフッドの戦闘員。",
-  "img": "images/xmen/sabretooth.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "ウルヴァリン: X-MEN ZERO (2009)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-toad",
-  "jp": "トード",
-  "en": "Toad",
-  "actor": "レイ・パーク",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "長い舌と驚異の跳躍力を持つブラザーフッドの一員。",
-  "img": "images/xmen/toad.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN: フューチャー&パスト (2014)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-iceman",
-  "jp": "ボビー・ドレイク / アイスマン",
-  "en": "Bobby Drake / Iceman",
-  "actor": "ショーン・アシュモア",
-  "debut": "X-MEN (2000)",
-  "group": "xmen",
-  "note": "触れたものを凍らせる学園の生徒。ローグの恋人。",
-  "img": "images/xmen/iceman.jpg",
-  "order": 38,
-  "date": "2000-07-14",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: フューチャー&パスト (2014)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-nightcrawler",
-  "jp": "カート・ワグナー / ナイトクローラー",
-  "en": "Kurt Wagner / Nightcrawler",
-  "actor": "アラン・カミング",
-  "debut": "X-MEN2 (2003)",
-  "group": "xmen",
-  "note": "瞬間移動を操る、敬虔で心優しい青い肌のミュータント。",
-  "img": "images/xmen/nightcrawler.jpg",
-  "order": 39,
-  "date": "2003-05-02",
-  "films": [
-   "X-MEN2 (2003)",
-   "X-MEN: アポカリプス (2016)",
-   "デッドプール2 (2018)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-stryker",
-  "jp": "ウィリアム・ストライカー",
-  "en": "William Stryker",
-  "actor": "ブライアン・コックス",
-  "debut": "X-MEN2 (2003)",
-  "group": "xmen",
-  "note": "ミュータント根絶を企む軍の科学者。ローガンの失われた過去を知る男。",
-  "img": "images/xmen/stryker.jpg",
-  "order": 39,
-  "date": "2003-05-02",
-  "films": [
-   "X-MEN2 (2003)",
-   "ウルヴァリン: X-MEN ZERO (2009)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-pyro",
-  "jp": "ジョン・アラダイス / パイロ",
-  "en": "John Allerdyce / Pyro",
-  "actor": "アーロン・スタンフォード",
-  "debut": "X-MEN2 (2003)",
-  "group": "xmen",
-  "note": "炎を操る学園の生徒。反抗心からマグニートーの側へ寝返る。",
-  "img": "images/xmen/pyro.jpg",
-  "order": 39,
-  "date": "2003-05-02",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-deathstrike",
-  "jp": "ユリコ・オヤマ / レディ・デスストライク",
-  "en": "Yuriko Oyama / Lady Deathstrike",
-  "actor": "ケリー・フー",
-  "debut": "X-MEN2 (2003)",
-  "group": "xmen",
-  "note": "ストライカーに操られる、アダマンチウムの爪を持つ女暗殺者。",
-  "img": "images/xmen/deathstrike.jpg",
-  "order": 39,
-  "date": "2003-05-02",
-  "films": [
-   "X-MEN2 (2003)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-colossus",
-  "jp": "ピョートル・ラスプーチン / コロッサス",
-  "en": "Piotr Rasputin / Colossus",
-  "actor": "ダニエル・クドモア",
-  "debut": "X-MEN2 (2003)",
-  "group": "xmen",
-  "note": "全身を鋼鉄に変える学園の生徒。『デッドプール』では別キャストのCGで登場。",
-  "img": "images/xmen/colossus.jpg",
-  "order": 39,
-  "date": "2003-05-02",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "デッドプール (2016)",
-   "デッドプール2 (2018)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-beast",
-  "jp": "ハンク・マッコイ / ビースト",
-  "en": "Hank McCoy / Beast",
-  "actor": "ケルシー・グラマー",
-  "debut": "X-MEN:ファイナル ディシジョン (2006)",
-  "group": "xmen",
-  "note": "青い毛に覆われた天才科学者。政府のミュータント省長官を務める。",
-  "img": "images/xmen/beast.jpg",
-  "order": 40,
-  "date": "2006-05-26",
-  "films": [
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: ファースト・ジェネレーション (2011)",
-   "X-MEN: フューチャー&パスト (2014)",
-   "X-MEN: アポカリプス (2016)",
-   "デッドプール2 (2018)",
-   "X-MEN: ダーク・フェニックス (2019)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-juggernaut",
-  "jp": "ケイン・マルコ / ジャガーノート",
-  "en": "Cain Marko / Juggernaut",
-  "actor": "ヴィニー・ジョーンズ",
-  "debut": "X-MEN:ファイナル ディシジョン (2006)",
-  "group": "xmen",
-  "note": "一度走り出したら誰にも止められない怪力の大男。",
-  "img": "images/xmen/juggernaut.jpg",
-  "order": 40,
-  "date": "2006-05-26",
-  "films": [
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-angel",
-  "jp": "ウォーレン・ワージントン3世 / エンジェル",
-  "en": "Warren Worthington III / Angel",
-  "actor": "ベン・フォスター",
-  "debut": "X-MEN:ファイナル ディシジョン (2006)",
-  "group": "xmen",
-  "note": "背中に白い翼を持つ青年。父が開発した「キュア」を拒み空へ逃れる。",
-  "img": "images/xmen/angel.jpg",
-  "order": 40,
-  "date": "2006-05-26",
-  "films": [
-   "X-MEN:ファイナル ディシジョン (2006)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-kitty",
-  "jp": "キティ・プライド",
-  "en": "Kitty Pryde",
-  "actor": "エリオット・ペイジ",
-  "debut": "X-MEN:ファイナル ディシジョン (2006)",
-  "group": "xmen",
-  "note": "壁をすり抜ける力を持つ学園の生徒。前2作にも別キャストで短く登場している。",
-  "img": "images/xmen/kitty.jpg",
-  "order": 40,
-  "date": "2006-05-26",
-  "films": [
-   "X-MEN (2000)",
-   "X-MEN2 (2003)",
-   "X-MEN:ファイナル ディシジョン (2006)",
-   "X-MEN: フューチャー&パスト (2014)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-deadpool",
-  "jp": "ウェイド・ウィルソン / デッドプール",
-  "en": "Wade Wilson / Deadpool",
-  "actor": "ライアン・レイノルズ",
-  "debut": "デッドプール (2016)",
-  "group": "xmen",
-  "note": "人体実験で不死身の体を得た元傭兵。第四の壁を越えて観客に話しかける。",
-  "img": "images/xmen/deadpool.jpg",
-  "order": 41,
-  "date": "2016-02-12",
-  "films": [
-   "デッドプール (2016)",
-   "デッドプール2 (2018)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-vanessa",
-  "jp": "ヴァネッサ",
-  "en": "Vanessa Carlysle",
-  "actor": "モリーナ・バッカリン",
-  "debut": "デッドプール (2016)",
-  "group": "xmen",
-  "note": "ウェイドの恋人。彼が全てを懸けて守ろうとする存在。",
-  "img": "images/xmen/vanessa.jpg",
-  "order": 41,
-  "date": "2016-02-12",
-  "films": [
-   "デッドプール (2016)",
-   "デッドプール2 (2018)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-weasel",
-  "jp": "ウィーゼル",
-  "en": "Weasel",
-  "actor": "T・J・ミラー",
-  "debut": "デッドプール (2016)",
-  "group": "xmen",
-  "note": "傭兵が集うバーの店主にして、ウェイドの悪友。",
-  "img": "images/xmen/weasel.jpg",
-  "order": 41,
-  "date": "2016-02-12",
-  "films": [
-   "デッドプール (2016)",
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-ajax",
-  "jp": "フランシス / エイジャックス",
-  "en": "Francis / Ajax",
-  "actor": "エド・スクライン",
-  "debut": "デッドプール (2016)",
-  "group": "xmen",
-  "note": "痛みを感じない人体実験の首謀者。ウェイドを怪物に変えた男。",
-  "img": "images/xmen/ajax.jpg",
-  "order": 41,
-  "date": "2016-02-12",
-  "films": [
-   "デッドプール (2016)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-negasonic",
-  "jp": "ネガソニック・ティーンエイジ・ウォーヘッド",
-  "en": "Negasonic Teenage Warhead",
-  "actor": "ブリアナ・ヒルデブランド",
-  "debut": "デッドプール (2016)",
-  "group": "xmen",
-  "note": "全身から爆発的なエネルギーを放つ、無愛想なX-MEN研修生。",
-  "img": "images/xmen/negasonic.jpg",
-  "order": 41,
-  "date": "2016-02-12",
-  "films": [
-   "デッドプール (2016)",
-   "デッドプール2 (2018)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-laura",
-  "jp": "ローラ / X-23",
-  "en": "Laura / X-23",
-  "actor": "ダフネ・キーン",
-  "debut": "LOGAN/ローガン (2017)",
-  "group": "xmen",
-  "note": "ローガンの遺伝子から生まれた少女。同じアダマンチウムの爪を持つ。",
-  "img": "images/xmen/laura.jpg",
-  "order": 42,
-  "date": "2017-03-03",
-  "films": [
-   "LOGAN/ローガン (2017)",
-   "デッドプール&ウルヴァリン (2024)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-caliban",
-  "jp": "キャリバン",
-  "en": "Caliban",
-  "actor": "スティーヴン・マーチャント",
-  "debut": "LOGAN/ローガン (2017)",
-  "group": "xmen",
-  "note": "ミュータントを探知できる、日光に弱いアルビノのミュータント。ローガンと共にチャールズを世話する。",
-  "img": "images/xmen/caliban.jpg",
-  "order": 42,
-  "date": "2017-03-03",
-  "films": [
-   "X-MEN: アポカリプス (2016)",
-   "LOGAN/ローガン (2017)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-pierce",
-  "jp": "ドナルド・ピアース",
-  "en": "Donald Pierce",
-  "actor": "ボイド・ホルブルック",
-  "debut": "LOGAN/ローガン (2017)",
-  "group": "xmen",
-  "note": "機械の義手を持つ私兵部隊「リーヴァーズ」のリーダー。",
-  "img": "images/xmen/pierce.jpg",
-  "order": 42,
-  "date": "2017-03-03",
-  "films": [
-   "LOGAN/ローガン (2017)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-cable",
-  "jp": "ネイサン・サマーズ / ケーブル",
-  "en": "Nathan Summers / Cable",
-  "actor": "ジョシュ・ブローリン",
-  "debut": "デッドプール2 (2018)",
-  "group": "xmen",
-  "note": "家族の仇を討つため未来からやって来た、機械化された兵士。",
-  "img": "images/xmen/cable.jpg",
-  "order": 43,
-  "date": "2018-05-18",
-  "films": [
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-domino",
-  "jp": "ドミノ",
-  "en": "Domino",
-  "actor": "ザジー・ビーツ",
-  "debut": "デッドプール2 (2018)",
-  "group": "xmen",
-  "note": "「幸運」そのものを能力とする傭兵。X-フォースの一員。",
-  "img": "images/xmen/domino.jpg",
-  "order": 43,
-  "date": "2018-05-18",
-  "films": [
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-firefist",
-  "jp": "ラッセル・コリンズ / ファイアフィスト",
-  "en": "Russell Collins / Firefist",
-  "actor": "ジュリアン・デニソン",
-  "debut": "デッドプール2 (2018)",
-  "group": "xmen",
-  "note": "拳から炎を放つ、孤児院育ちの少年。",
-  "img": "images/xmen/firefist.jpg",
-  "order": 43,
-  "date": "2018-05-18",
-  "films": [
-   "デッドプール2 (2018)"
-  ],
-  "series": []
- },
- {
-  "id": "xm-yukio",
-  "jp": "ユキオ",
-  "en": "Yukio",
-  "actor": "忽那汐里",
-  "debut": "デッドプール2 (2018)",
-  "group": "xmen",
-  "note": "ネガソニックの恋人。いつも明るく「ハーイ、ウェイド！」と挨拶する。",
-  "img": "images/xmen/yukio.jpg",
-  "order": 43,
-  "date": "2018-05-18",
-  "films": [
-   "デッドプール2 (2018)",
-   "デッドプール&ウルヴァリン (2024)"
   ],
   "series": []
  }
