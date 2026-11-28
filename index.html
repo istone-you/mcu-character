@@ -110,7 +110,7 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 #wmodal .sheet .pic img{object-position:center top}
 #film-list.no-chips.no-story .film{display:flex;flex-direction:column;padding:0;margin:0;gap:0;overflow:hidden;align-items:stretch}
 #film-list.no-chips.no-story .film .poster{width:100%;border-radius:0}
-#film-list.no-chips.no-story .film > div{padding:10px 11px 12px}
+#film-list.no-chips.no-story .film > div:not(.pw){padding:10px 11px 12px}
 #film-list.no-chips.no-story .film-head{gap:6px}
 #film-list.no-chips.no-story .film-head h3{font-size:13px;width:100%;order:2}
 #film-list.no-chips.no-story .film-head .yr{font-size:11px;padding:2px 6px}
@@ -118,7 +118,7 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 .fgroup h2{font-size:15.5px;font-weight:700;margin-bottom:6px}
 .film{border:1px solid var(--line);background:var(--card);border-radius:13px;padding:16px 18px;margin-top:12px;
  display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:start}
-.film > div{min-width:0}
+.film > div:not(.pw){min-width:0}
 .film .poster{width:120px;aspect-ratio:2/3;object-fit:cover;border-radius:8px;display:block;background:#0e1119}
 .kind{font-size:11px;font-weight:700;color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:3px 7px;flex-shrink:0}
 @media(max-width:680px){.film{grid-template-columns:84px 1fr;gap:12px;padding:12px}.film .poster{width:84px}.film .story{font-size:13px}}
@@ -167,6 +167,8 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 ::view-transition-image-pair(hero){overflow:hidden;border-radius:12px}
 ::view-transition-old(hero),::view-transition-new(hero){width:100%;height:100%;object-fit:cover}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
+.thumb .ph{position:absolute;inset:0}
+.pw{display:block}
 .vtag{position:absolute;top:9px;left:9px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.14em;color:#fff;
  background:var(--red);border-radius:5px;padding:3px 7px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 /* /CMODE */
@@ -289,6 +291,8 @@ const openChar = i => {
   modal.classList.add("on");
 };
 // 一覧の画像と詳細の画像をつなぐアニメーション（非対応ブラウザではそのまま切り替え）
+// 名前は画像を包む枠に付ける。img に付け外しすると iPhone（WebKit）で画像が描き直されないため。
+const repaint = el => el && el.querySelectorAll("img").forEach(img => { img.style.transform = "translateZ(0)"; requestAnimationFrame(() => { img.style.transform = ""; }); });
 const morph = (from, to, update) => {
   if (!document.startViewTransition || !from || !to || !from.isConnected || !from.getClientRects().length) { update(); return; }
   from.style.viewTransitionName = "hero";
@@ -297,12 +301,12 @@ const morph = (from, to, update) => {
     update();
     to.style.viewTransitionName = "hero";
   });
-  t.finished.finally(() => { to.style.viewTransitionName = ""; });
+  t.finished.finally(() => { to.style.viewTransitionName = ""; repaint(to); repaint(from); });
 };
 let charFrom = null;
 const shut = () => {
   if (!modal.classList.contains("on")) return;
-  morph(document.getElementById("m-img"), charFrom, () => modal.classList.remove("on"));
+  morph(document.querySelector("#modal .pic"), charFrom, () => modal.classList.remove("on"));
   charFrom = null;
 };
 document.getElementById("close").onclick = shut;
@@ -342,7 +346,7 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
   let workFrom = null;
   const wshut = () => {
     if (!wmodal.classList.contains("on")) return;
-    morph(document.getElementById("w-img"), workFrom, () => wmodal.classList.remove("on"));
+    morph(document.querySelector("#wmodal .pic"), workFrom, () => wmodal.classList.remove("on"));
     workFrom = null;
   };
   document.getElementById("wclose").onclick = wshut;
@@ -369,12 +373,14 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
       body.append(head);
       if (chips.children.length) body.append(chips);
       if (f.watched !== false) body.append(f.story ? el("p", "story", f.story) : el("p", "nostory", "あらすじは未掲載です。"));
-      a.append(img, body);
+      const pw = el("div", "pw");
+      pw.append(img);
+      a.append(pw, body);
       a.onclick = e => {
         if (e.target.closest(".chip")) return;
         if (list.classList.contains("no-chips") && list.classList.contains("no-story")) {
-          workFrom = img;
-          morph(img, document.getElementById("w-img"), () => openWork(f));
+          workFrom = pw;
+          morph(pw, document.querySelector("#wmodal .pic"), () => openWork(f));
         }
       };
       g.append(a);
@@ -453,12 +459,14 @@ const VILLAIN = new Set();  // 表示中の枠で敵役のキャラ
       img.src = d.img; img.alt = jp; img.loading = "lazy";
       const nm = el("div", "nm");
       nm.append(el("div", "jp", jp), el("div", "en", alias || d.en));
-      thumb.append(img, nm);
+      const ph = el("div", "ph");
+      ph.append(img);
+      thumb.append(ph, nm);
       if (villain) thumb.append(el("span", "vtag", "VILLAIN"));
       card.append(thumb, el("div", "ac", d.actor));
       card.onclick = () => {
-        charFrom = img;
-        morph(img, document.getElementById("m-img"), () => openChar(i));
+        charFrom = ph;
+        morph(ph, document.querySelector("#modal .pic"), () => openChar(i));
       };
       grid.append(card);
     });
