@@ -154,6 +154,15 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 #pane-chars.flat .sec,#pane-chars.flat .grid{display:contents}
 #pane-chars.flat .sec-head{display:none}
 @media(max-width:680px){#pane-chars.flat .fgroup{grid-template-columns:repeat(auto-fill,minmax(144px,1fr));gap:12px}}
+@media(max-width:680px){
+ .sheet{grid-template-rows:auto minmax(0,1fr)}
+ .sheet .pic{height:40vh;display:flex;align-items:center;justify-content:center}
+ .sheet .pic img{width:100%;height:100%;object-fit:contain;object-position:center}
+}
+.wlink{cursor:pointer;text-decoration:underline;text-decoration-color:rgba(255,255,255,.25);text-underline-offset:3px}
+.wlink:hover{color:#fff;text-decoration-color:var(--red)}
+.sec-head .wlink{text-decoration:none}
+.sec-head .wlink:hover{text-decoration:underline;text-decoration-color:var(--red)}
 .vtag{position:absolute;top:9px;left:9px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.14em;color:#fff;
  background:var(--red);border-radius:5px;padding:3px 7px;box-shadow:0 2px 8px rgba(0,0,0,.4)}
 /* /CMODE */
@@ -166,7 +175,7 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
   <header>
     <div class="eyebrow" id="h-eyebrow">FILMS &amp; SERIES</div>
     <h1 id="h-title">映画・ドラマ一覧</h1>
-    <p class="sub" id="h-sub">MCU、フォックス版X-MEN、ソニーのスパイダーマン／ヴェノムの映画・ドラマ62作品を公開順に。作品を押すと詳細が開きます。</p>
+    <p class="sub" id="h-sub">MCU、フォックス版X-MEN、Sonyのスパイダーマン／ヴェノムの映画・ドラマ62作品を公開順に。作品を押すと詳細が開きます。</p>
   </header>
   <nav class="tabs">
     <button class="tab on" data-tab="films">映画・ドラマ</button>
@@ -258,10 +267,20 @@ const openChar = i => {
   document.getElementById("m-en").textContent = d.en;
   document.getElementById("m-note").textContent = d.note;
   document.getElementById("m-actor").textContent = d.actor;
-  document.getElementById("m-debut").textContent = d.debut;
+  const debut = document.getElementById("m-debut");
+  debut.textContent = d.debut;
+  debut.className = FILMS.some(f => f.title === d.debut) ? "wlink" : "";
+  debut.onclick = () => window.openWork(d.debut);
   [["films", d.films], ["series", d.series]].forEach(([k, list]) => {
     document.getElementById("r-" + k).hidden = !list.length;
-    document.getElementById("m-" + k).replaceChildren(...list.map(t => Object.assign(document.createElement("li"), { textContent: t })));
+    document.getElementById("m-" + k).replaceChildren(...list.map(t => {
+      const li = document.createElement("li");
+      const known = FILMS.some(f => f.title === t);
+      const span = Object.assign(document.createElement("span"), { textContent: t, className: known ? "wlink" : "" });
+      if (known) span.onclick = () => window.openWork(t);
+      li.append(span);
+      return li;
+    }));
   });
   modal.classList.add("on");
 };
@@ -292,11 +311,18 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
     document.getElementById("w-chars-row").hidden = !chips.children.length;
     wmodal.classList.add("on");
   };
+  window.openWork = title => {
+    const f = FILMS.find(x => x.title === title);
+    if (!f) return false;
+    document.getElementById("modal").classList.remove("on");
+    openWork(f);
+    return true;
+  };
   const wshut = () => wmodal.classList.remove("on");
   document.getElementById("wclose").onclick = wshut;
   wmodal.onclick = e => { if (e.target === wmodal) wshut(); };
   document.addEventListener("keydown", e => { if (e.key === "Escape") wshut(); });
-  [["mcu", "マーベル・シネマティック・ユニバース"], ["fox", "X-MEN（20世紀フォックス）"], ["sony", "スパイダーマン／ヴェノム（ソニー）"]].forEach(([s, label]) => {
+  [["mcu", "マーベル・シネマティック・ユニバース"], ["fox", "X-MEN（20世紀フォックス）"], ["sony", "スパイダーマン／ヴェノム（Sony）"]].forEach(([s, label]) => {
     const g = el("section", "fgroup");
     g.append(el("h2", null, label));
     FILMS.filter(f => f.series === s).forEach(f => {
@@ -371,13 +397,18 @@ const VILLAIN = new Set();  // 表示中の枠で敵役のキャラ
   const groups = { mcu: el("section", "fgroup"), fox: el("section", "fgroup"), sony: el("section", "fgroup") };
   groups.mcu.append(el("h2", null, "マーベル・シネマティック・ユニバース"));
   groups.fox.append(el("h2", null, "X-MEN（20世紀フォックス）"));
-  groups.sony.append(el("h2", null, "スパイダーマン／ヴェノム（ソニー）"));
+  groups.sony.append(el("h2", null, "スパイダーマン／ヴェノム（Sony）"));
   root.append(groups.mcu, groups.fox, groups.sony);
   [...sections.entries()].sort((a, b) => a[1].day.localeCompare(b[1].day)).forEach(([label, s]) => {
     const list = groups[s.series];
     const sec = el("section", "sec");
     const head = el("div", "sec-head");
-    head.append(el("span", "yr", s.day.slice(0, 4)), el("span", "ttl", s.label.replace(/\s*\(\d{4}\)$/, "")), el("span", "ln"));
+    const ttl = el("span", "ttl", s.label.replace(/\s*\(\d{4}\)$/, ""));
+    if (FILMS.some(f => f.title === s.label)) {
+      ttl.classList.add("wlink");
+      ttl.onclick = () => window.openWork(s.label);
+    }
+    head.append(el("span", "yr", s.day.slice(0, 4)), ttl, el("span", "ln"));
     const grid = el("div", "grid");
     // 他の作品から移ってきたキャラは後ろに。その中では味方を敵より先に並べる
     const isV = i => (DATA[i].villain || []).includes(s.label) ? 1 : 0;
@@ -423,7 +454,7 @@ const VILLAIN = new Set();  // 表示中の枠で敵役のキャラ
 // /WATCH
 // TABS
 const TABS = {
-  films: ["FILMS & SERIES", "映画・ドラマ一覧", "MCU、フォックス版X-MEN、ソニーのスパイダーマン／ヴェノムの映画・ドラマ62作品を公開順に。作品を押すと詳細が開きます。"],
+  films: ["FILMS & SERIES", "映画・ドラマ一覧", "MCU、フォックス版X-MEN、Sonyのスパイダーマン／ヴェノムの映画・ドラマ62作品を公開順に。作品を押すと詳細が開きます。"],
   chars: ["CHARACTERS", "キャラクター一覧", `表示中の${VISIBLE.length}人を、作品の公開順・登場順に。カードをクリックすると詳細が開きます。`],
 };
 const QUIZHEAD = ["CHARACTERS", "キャラクタークイズ", `表示中の${VISIBLE.length}人からランダムに出題。顔を見て名前を当ててください。`];
