@@ -167,6 +167,9 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 ::view-transition-image-pair(hero){overflow:hidden;border-radius:12px}
 ::view-transition-old(hero),::view-transition-new(hero){width:100%;height:100%;object-fit:cover}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.25s}
+::view-transition-group(sheet){animation-duration:.4s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+::view-transition-image-pair(sheet){overflow:hidden;border-radius:18px}
+::view-transition-old(sheet),::view-transition-new(sheet){width:100%;height:auto;animation-duration:.3s}
 .thumb .ph{position:absolute;inset:0}
 .pw{display:block}
 .vtag{position:absolute;top:9px;left:9px;z-index:2;font-size:10px;font-weight:800;letter-spacing:.14em;color:#fff;
@@ -294,16 +297,18 @@ const openChar = i => {
 // 一覧の画像と詳細の画像をつなぐアニメーション（非対応ブラウザではそのまま切り替え）
 // 名前は画像を包む枠に付ける。img に付け外しすると iPhone（WebKit）で画像が描き直されないため。
 const repaint = el => el && el.querySelectorAll("img").forEach(img => { img.style.transform = "translateZ(0)"; requestAnimationFrame(() => { img.style.transform = ""; }); });
-const morph = (from, to, update) => {
+const morph = (from, to, update, name = "hero") => {
   if (!document.startViewTransition || !from || !to || !from.isConnected || !from.getClientRects().length) { update(); return; }
-  from.style.viewTransitionName = "hero";
+  from.style.viewTransitionName = name;
   const t = document.startViewTransition(() => {
     from.style.viewTransitionName = "";
     update();
-    to.style.viewTransitionName = "hero";
+    to.style.viewTransitionName = name;
   });
   t.finished.finally(() => { to.style.viewTransitionName = ""; repaint(to); repaint(from); });
 };
+// 詳細画面から別の詳細画面へ：枠が変形しながら中身が入れ替わる
+const swapSheet = (fromModal, toModal, update) => morph(fromModal.querySelector(".sheet"), toModal.querySelector(".sheet"), update, "sheet");
 let charFrom = null;
 const shut = () => {
   if (!modal.classList.contains("on")) return;
@@ -330,7 +335,7 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
     const chips = document.getElementById("w-chars");
     chips.replaceChildren(...charsOf(f).map(([d, i]) => {
       const b = el("button", "chip", d.jp.split(" / ")[0]);
-      b.onclick = () => { wmodal.classList.remove("on"); openChar(i); };
+      b.onclick = () => swapSheet(wmodal, document.getElementById("modal"), () => { wmodal.classList.remove("on"); workFrom = null; charFrom = null; openChar(i); });
       return b;
     }));
     document.getElementById("w-chars-row").hidden = !chips.children.length;
@@ -340,9 +345,9 @@ const FILMS = [{"title": "X-MEN (2000)", "kind": "film", "series": "fox", "date"
   window.openWork = title => {
     const f = FILMS.find(x => x.title === title);
     if (!f) return false;
-    document.getElementById("modal").classList.remove("on");
-    workFrom = null;
-    openWork(f);
+    const cmodal = document.getElementById("modal");
+    const go = () => { cmodal.classList.remove("on"); charFrom = null; workFrom = null; openWork(f); };
+    cmodal.classList.contains("on") ? swapSheet(cmodal, wmodal, go) : go();
     return true;
   };
   let workFrom = null;
