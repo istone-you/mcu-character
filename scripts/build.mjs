@@ -1,6 +1,8 @@
 // microCMS のデータを index.html に埋め込んで dist/index.html を作る。
-// 使い方: MICROCMS_API_KEY=... node scripts/build.mjs
+// 使い方: node scripts/build.mjs（キーは環境変数か .env の MICROCMS_API_KEY）
 import fs from "node:fs";
+
+if (fs.existsSync(".env")) process.loadEnvFile(".env");
 
 const DOMAIN = process.env.MICROCMS_SERVICE_DOMAIN || "marvel";
 const KEY = process.env.MICROCMS_API_KEY;
@@ -23,9 +25,10 @@ const one = v => (Array.isArray(v) ? v[0] : v);
 const day = iso => iso.slice(0, 10);
 const byDate = (a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title);
 
+// ページでは「タイトル (公開年)」で作品を見分ける
 const works = (await getAll("works")).map(w => ({
   id: w.id,
-  title: w.title,
+  title: `${w.title} (${day(w.date).slice(0, 4)})`,
   kind: one(w.kind),
   series: one(w.series),
   date: day(w.date),
