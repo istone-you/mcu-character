@@ -37,7 +37,9 @@ const works = (await getAll("works")).map(w => ({
   watched: w.watched !== false,
   inList: w.inList !== false,
   postCredits: w.postCredits || "",
-  earth: w.earth?.id || "",                       // どのアース（宇宙）の話か（earths API）
+  // アース（earths API）。1件目が舞台で、時系列順の分け方に使う。2件目以降は補足
+  earth: w.earths?.[0]?.earth?.id || "",
+  earthList: (w.earths || []).map(e => ({ name: e.earth?.name || "", note: e.note || "" })),
   era: w.era || "",                               // 作中の年代（例: 2018〜2023）
   appearances: (w.appearances || []).map(a => ({ id: a.character.id, event: a.event || "" })),  // 出演（クレジット順）
   villains: (w.villains || []).map(c => c.id),

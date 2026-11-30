@@ -66,6 +66,19 @@ h1{font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:.02em}
 .apps{list-style:none;display:flex;flex-direction:column;gap:5px;line-height:1.5}
 .apps li{padding-left:1em;text-indent:-1em}
 .apps li::before{content:"・";color:var(--dim2)}
+/* 作品カードの補足のアース */
+.earth-more{list-style:none;margin-top:8px;display:grid;gap:3px;font-size:12px;line-height:1.55;color:var(--dim)}
+.earth-more li{padding-left:1em;text-indent:-1em}
+.earth-more li::before{content:"＋";color:var(--dim2)}
+/* 画像のみ：ポスターだけを並べる */
+#film-list.image-only .film > div:not(.pw){display:none}
+#pane-films .ftog.off{opacity:.4;pointer-events:none}
+/* 補足のアースは時系列順のときだけ出す */
+#film-list.no-timeline .earth-more{display:none!important}  /* ポスター一覧の表示指定より優先する */
+/* ポスター一覧では説明を省いてアース名だけを横に並べる（カードの高さをそろえるため） */
+#film-list.no-chips.no-story .earth-more{display:flex;flex-wrap:wrap;gap:2px 8px;font-size:11px}
+#film-list.no-chips.no-story .earth-more li{padding-left:0;text-indent:0}
+#film-list.no-chips.no-story .earth-more .note{display:none}
 /* 経歴・ポストクレジット */
 .hist{list-style:none;border-left:2px solid var(--line);margin-left:4px}
 .hist li{position:relative;padding:0 0 16px 16px;font-size:13px;line-height:1.75;color:#cfd6e2}
@@ -202,7 +215,7 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
   <header>
     <div class="eyebrow" id="h-eyebrow">FILMS &amp; SERIES</div>
     <h1 id="h-title">映画・ドラマ一覧</h1>
-    <p class="sub" id="h-sub">MCU、フォックス版X-MEN、Sonyのスパイダーマン／ヴェノムの映画・ドラマを公開順に。作品を押すと詳細が開きます。</p>
+    <p class="sub" id="h-sub">MCU、フォックス版X-MEN、Sonyのスパイダーマンの映画・ドラマを公開順に。作品を押すと詳細が開きます。</p>
   </header>
   <nav class="tabs">
     <button class="tab on" data-tab="films">映画・ドラマ</button>
@@ -244,6 +257,7 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
     <button class="ftog" data-opt="chips">キャラ表示</button>
     <button class="ftog" data-opt="story">あらすじ表示</button>
     <button class="ftog" data-opt="timeline">時系列順</button>
+    <button class="ftog" data-opt="imageonly">画像のみ</button>
   </div>
   <div id="film-list"></div>
 </div>
@@ -260,6 +274,7 @@ footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);
     <div class="bd">
       <p class="note" id="w-story"></p>
       <div class="rows" id="w-chars-row">
+        <div class="row" id="w-earth-row"><span>アース</span><ul class="apps" id="w-earths"></ul></div>
         <div class="row"><span>登場キャラ</span><div class="chips" id="w-chars"></div></div>
       </div>
       <div class="sec2" id="w-pc-row"><h3>ポストクレジット</h3><p class="pc" id="w-pc"></p></div>
@@ -391,7 +406,13 @@ const FILMS = [];  // ビルド時に microCMS の作品で置き換える
       b.onclick = () => swapSheet(wmodal, document.getElementById("modal"), () => { wmodal.classList.remove("on"); workFrom = null; charFrom = null; openChar(i); });
       return b;
     }));
-    document.getElementById("w-chars-row").hidden = !chips.children.length;
+    // アース（1件目が舞台、2件目以降は補足つき）は時系列順のときだけ出す
+    const byTimeline = (() => { try { return localStorage.getItem("films-v2-timeline") === "1"; } catch (e) { return false; } })();
+    document.getElementById("w-earths").replaceChildren(...(f.earthList || []).map(e =>
+      el("li", null, e.note ? `${e.name}：${e.note}` : e.name)));
+    const earthRow = document.getElementById("w-earth-row");
+    earthRow.hidden = !byTimeline || !(f.earthList || []).length;
+    document.getElementById("w-chars-row").hidden = !chips.children.length && earthRow.hidden;
     document.getElementById("w-pc").textContent = f.pc || "";
     document.getElementById("w-pc-row").hidden = f.watched === false || !f.pc;  // 未視聴はネタバレになるので出さない
     wmodal.classList.add("on");
@@ -434,6 +455,17 @@ const FILMS = [];  // ビルド時に microCMS の作品で置き換える
         chips.append(b);
       });
       body.append(head);
+      // 補足のアース（2件目以降）
+      const more = (f.earthList || []).slice(1);
+      if (more.length) {
+        const ul = el("ul", "earth-more");
+        more.forEach(e => {
+          const li = el("li", null, e.name);
+          if (e.note) li.append(el("span", "note", `：${e.note}`));
+          ul.append(li);
+        });
+        body.append(ul);
+      }
       if (chips.children.length) body.append(chips);
       if (f.watched !== false) body.append(f.story ? el("p", "story", f.story) : el("p", "nostory", "あらすじは未掲載です。"));
       const pw = el("div", "pw");
@@ -481,12 +513,23 @@ const FILMS = [];  // ビルド時に microCMS の作品で置き換える
       list.append(...seriesGroups);
     }
   };
+  // 「画像のみ」がオンのときはポスターだけを並べる。キャラ表示・あらすじ表示はその間は効かない
+  const isOn = opt => document.querySelector(`#pane-films .ftog[data-opt=${opt}]`)?.classList.contains("on");
+  const syncImageOnly = () => {
+    const only = isOn("imageonly");
+    list.classList.toggle("image-only", only);
+    ["chips", "story"].forEach(o => {
+      list.classList.toggle("no-" + o, only || !isOn(o));
+      document.querySelector(`#pane-films .ftog[data-opt=${o}]`).classList.toggle("off", only);
+    });
+  };
   document.querySelectorAll(".ftog").forEach(b => {
     const k = "films-v2-" + b.dataset.opt;
     const set = on => {
       b.classList.toggle("on", on);
       list.classList.toggle("no-" + b.dataset.opt, !on);
       if (b.dataset.opt === "timeline") reorder(on);
+      if (["imageonly", "chips", "story"].includes(b.dataset.opt) && list.closest("#pane-films")) syncImageOnly();
     };
     try { set(localStorage.getItem(k) === "1"); } catch (e) { set(false); }
     b.onclick = () => {
@@ -619,7 +662,7 @@ const VILLAIN = new Set();  // 通常表示の枠で敵役のキャラ（クイ�
 // /WATCH
 // TABS
 const TABS = {
-  films: ["FILMS & SERIES", "映画・ドラマ一覧", `MCU、フォックス版X-MEN、Sonyのスパイダーマン／ヴェノムの映画・ドラマ${FILMS.length}作品を公開順に。作品を押すと詳細が開きます。`],
+  films: ["FILMS & SERIES", "映画・ドラマ一覧", `MCU、フォックス版X-MEN、Sonyのスパイダーマンの映画・ドラマ${FILMS.length}作品を公開順に。作品を押すと詳細が開きます。`],
   chars: ["CHARACTERS", "キャラクター一覧", `表示中の${VISIBLE.length}人を、作品の公開順・登場順に。カードをクリックすると詳細が開きます。`],
 };
 const QUIZHEAD = ["CHARACTERS", "キャラクタークイズ", `表示中の${VISIBLE.length}人からランダムに出題。顔を見て名前を当ててください。`];
