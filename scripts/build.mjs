@@ -29,15 +29,15 @@ const byDate = (a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b
 const works = (await getAll("works")).map(w => ({
   id: w.id,
   title: `${w.title} (${day(w.date).slice(0, 4)})`,
-  kind: one(w.kind),
-  series: one(w.series),
+  kind: one(w.kind),                              // 映画 / ドラマ / スペシャル
+  series: w.series?.id || "",                     // 区切り（sections API）
   date: day(w.date),
   img: w.poster ? `${w.poster.url}?w=360&h=540&fit=crop` : "",
   story: w.story || "",
   watched: w.watched !== false,
   inList: w.inList !== false,
   postCredits: w.postCredits || "",
-  earth: one(w.earth) || "",                      // どのアース（宇宙）の話か
+  earth: w.earth?.id || "",                       // どのアース（宇宙）の話か（earths API）
   era: w.era || "",                               // 作中の年代（例: 2018〜2023）
   appearances: (w.appearances || []).map(a => ({ id: a.character.id, event: a.event || "" })),  // 出演（クレジット順）
   villains: (w.villains || []).map(c => c.id),
@@ -54,7 +54,7 @@ const eraKey = w => w.eraKey;
 const workById = Object.fromEntries(works.map(w => [w.id, w]));
 // キャラの登場作品・ヴィランの作品は、作品側のキャスト・ヴィランから逆算する
 const appearances = id => works.filter(w => w.cast.includes(id)).sort(byDate);
-const titlesOf = (list, kind) => list.filter(w => (kind === "film") === (w.kind === "film")).map(w => w.title);
+const titlesOf = (list, kind) => list.filter(w => (kind === "film") === (w.kind === "映画")).map(w => w.title);
 
 const characters = (await getAll("characters"))
   .map(c => {
@@ -65,7 +65,6 @@ const characters = (await getAll("characters"))
       en: c.nameEn || "",
       actor: c.actor || "",
       debut: debut.title,
-      group: c.group || "",
       note: c.note || "",
       img: c.image ? `${c.image.url}?h=640` : "",
       date: debut.date,
@@ -93,14 +92,23 @@ characters.forEach(c => delete c.sortOrder);
 const listed = works.filter(w => w.inList).sort(byDate)
   .map(({ id, inList, villains, appearances, postCredits, ...w }) => ({ ...w, pc: postCredits }));
 
+// アースと区切りの表示名・並び順は microCMS で管理する
+const byOrder = (a, b) => a.sortOrder - b.sortOrder;
+const earths = (await getAll("earths")).sort(byOrder).map(e => ({ id: e.id, name: e.name }));
+const sections = (await getAll("sections")).sort(byOrder).map(e => ({ id: e.id, name: e.name }));
+// 一覧にない作品も含めた、作品タイトル → 区切り（キャラの枠が一覧にない作品のとき用）
+const workSection = Object.fromEntries(works.map(w => [w.title, w.series]));
+
 let html = fs.readFileSync("index.html", "utf8");
 const swap = (re, value) => {
   if (!re.test(html)) throw new Error(`placeholder not found: ${re}`);
   html = html.replace(re, () => value);
 };
-swap(/^const DATA = .*;$/m, `const DATA = ${JSON.stringify(characters)};`);
-swap(/^const FILMS = .*;$/m, `const FILMS = ${JSON.stringify(listed)};`);
-html = html.replace(/映画・ドラマ\d+作品/g, `映画・ドラマ${listed.length}作品`);
+swap(/^const DATA = .*$/m, `const DATA = ${JSON.stringify(characters)};`);
+swap(/^const FILMS = .*$/m, `const FILMS = ${JSON.stringify(listed)};`);
+swap(/^const EARTHS = .*$/m, `const EARTHS = ${JSON.stringify(earths)};`);
+swap(/^const SECTIONS = .*$/m, `const SECTIONS = ${JSON.stringify(sections)};`);
+swap(/^const WORK_SECTION = .*$/m, `const WORK_SECTION = ${JSON.stringify(workSection)};`);
 
 fs.mkdirSync("dist", { recursive: true });
 fs.writeFileSync("dist/index.html", html);
